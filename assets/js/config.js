@@ -49,7 +49,7 @@ window.RUTA340 = {
   // fechas del año, con el día de inicio y el de fin (ambos incluidos). Ejemplo:
   //   { nombre: 'Semana Blanca', desde: '2027-02-26', hasta: '2027-03-07', temporada: 'media' },
   fechasEspeciales: [
-    { nombre: 'Semana Blanca', desde: '2027-02-22', hasta: '2027-02-26', temporada: 'media' },
+    { nombre: 'Semana Blanca', desde: '2027-02-19', hasta: '2027-02-28', temporada: 'media' },
     { nombre: 'Carreras de Jerez', desde: '2027-05-07', hasta: '2027-05-09', temporada: 'media' },
   ],
 
