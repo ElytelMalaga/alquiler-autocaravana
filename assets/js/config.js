@@ -49,6 +49,8 @@ window.RUTA340 = {
   // fechas del año, con el día de inicio y el de fin (ambos incluidos). Ejemplo:
   //   { nombre: 'Semana Blanca', desde: '2027-02-26', hasta: '2027-03-07', temporada: 'media' },
   fechasEspeciales: [
+    { nombre: 'Semana Blanca', desde: '2027-02-22', hasta: '2027-02-26', temporada: 'media' },
+    { nombre: 'Carreras de Jerez', desde: '2027-05-07', hasta: '2027-05-09', temporada: 'media' },
   ],
 
   // RESEÑAS DE GOOGLE
@@ -68,5 +70,6 @@ window.RUTA340 = {
   // y día de devolución, ambos incluidos). Formato AAAA-MM-DD. Ejemplo:
   //   { desde: '2027-07-01', hasta: '2027-07-12' },
   reservas: [
+    { desde: '2026-12-24', hasta: '2027-01-14' },
   ]
 };
