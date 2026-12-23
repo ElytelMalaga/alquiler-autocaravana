@@ -1,4 +1,4 @@
-/* Página del cliente: vídeos protegidos. La clave viaja en el enlace, detrás de la almohadilla */
+/* Página «Cómo funciona»: vídeo largo por temas y mini tutoriales */
 (function () {
   'use strict';
   const BASE = window.GUIA.videos, box = document.getElementById('video');
@@ -6,11 +6,9 @@
   const abiertos = [];
   let largo = null, clave = null;
   try {
-    const b = atob(location.hash.slice(1).replace(/-/g, '+').replace(/_/g, '/'));
+    const b = atob(window.GUIA.clave.replace(/-/g, '+').replace(/_/g, '/'));
     if (b.length === 16) clave = Uint8Array.from(b, c => c.charCodeAt(0));
-  } catch (e) { /* enlace incompleto */ }
-  // Si se abre el enlace completo con la página ya abierta, hay que volver a cargarla
-  addEventListener('hashchange', () => location.reload());
+  } catch (e) { /* sin clave */ }
   const claveUrl = clave && URL.createObjectURL(new Blob([clave]));
   const conHls = !!(window.Hls && Hls.isSupported());
 
@@ -20,7 +18,7 @@
     p.textContent = texto;
     if (!texto.startsWith('Cargando')) p.scrollIntoView({ block: 'center' });
   }
-  const fallo = caja => aviso(caja, 'El vídeo no ha cargado. Comprueba la conexión y que has abierto el enlace completo. Las instrucciones por escrito están más abajo.');
+  const fallo = caja => aviso(caja, 'El vídeo no ha cargado. Comprueba la conexión y recarga la página. Las instrucciones por escrito están más abajo.');
 
   function nuevo(caja) {
     const v = document.createElement('video');
@@ -78,10 +76,9 @@
     temas.forEach(b => { if (b !== act) b.removeAttribute('aria-current'); });
     if (act) act.setAttribute('aria-current', 'true');
   }
-  const incompleto = caja => aviso(caja, 'A este enlace le falta el final. Ábrelo desde el mensaje que te enviamos o escríbenos por WhatsApp.');
 
   function ver(t) {
-    if (!clave) return incompleto(box);
+    if (!clave) return fallo(box);
     const n = temas.filter(b => +b.dataset.t <= t + .3).length;
     if (!largo) {
       largo = nuevo(box);
@@ -98,12 +95,15 @@
     marca(t);
   }
   box.querySelector('.poster').addEventListener('click', () => ver(0));
+  // Enlace directo a un momento: ?t=77 (Google lo usa en los momentos clave)
+  const t0 = parseFloat(new URLSearchParams(location.search).get('t'));
+  if (t0 >= 0) ver(t0);
   temas.forEach(b => b.addEventListener('click', () => {
     ver(+b.dataset.t + .05);
     box.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   }));
   document.querySelectorAll('.clip').forEach(c => c.querySelector('.poster').addEventListener('click', () => {
-    if (!clave) return incompleto(c);
+    if (!clave) return fallo(c);
     const v = nuevo(c);
     if (conHls) { conectar(v, c, c.dataset.clip, 0); v.play().catch(() => {}); }
     else conParte(v, c, parseInt(c.dataset.clip.slice(1), 10), false);

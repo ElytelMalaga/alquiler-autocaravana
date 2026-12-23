@@ -39,6 +39,9 @@
 .clip .play { width: 60px; height: 60px; margin-left: -30px; bottom: 14%; }
 .clip .play svg { width: 32px; height: 32px; }
 .cap-tx > :first-child { margin-top: 0; }
+.g-trans p { max-width: 68ch; }
+.g-cta p { max-width: 56ch; }
+.g-copy .crumbs, .g-copy .crumbs a { color: rgba(255,255,255,.85); }
 .cap-b h3 { font-size: 1.1rem; margin: 26px 0 8px; }
 .cap-b ol, .cap-b ul { margin: 0; padding-left: 1.35em; }
 .cap-b li { margin-bottom: 7px; max-width: 62ch; padding-left: 4px; }

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://alquiler-autocaravana.com/</loc>
     <lastmod>2026-11-25</lastmod>
@@ -323,5 +323,17 @@
   <url>
     <loc>https://alquiler-autocaravana.com/cookies.html</loc>
     <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://alquiler-autocaravana.com/como-funciona.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://alquiler-autocaravana.com/assets/img/guia-portada-h.jpg</video:thumbnail_loc>
+      <video:title>Cómo funciona una autocaravana: agua, gas, WC, camas y todo lo demás</video:title>
+      <video:description>Vídeo de 13 minutos con todo el funcionamiento de una autocaravana Roller Team Kronos 284 TL, explicado por la empresa que la alquila en Mijas Costa (Málaga).</video:description>
+      <video:content_loc>https://elytelmalaga.github.io/ruta340-videos/como-funciona-una-autocaravana.mp4</video:content_loc>
+      <video:duration>813</video:duration>
+      <video:publication_date>2026-12-23T16:00:00+01:00</video:publication_date>
+    </video:video>
   </url>
 </urlset>

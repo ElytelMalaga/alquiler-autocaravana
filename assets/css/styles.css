@@ -687,7 +687,7 @@ button.cromo-photo:focus-visible { outline: 3px solid var(--orange); outline-off
 /* Cabecera: sitio para el selector de idioma */
 .brand-text strong, .brand-text small, .header-phone, .site-nav a { white-space: nowrap; }
 @media (max-width: 1280px) { .header-phone span { display: none; } .site-nav { gap: 20px; } }
-@media (max-width: 1100px) and (min-width: 981px) { .brand-text small { display: none; } .site-nav { gap: 16px; } .site-nav a { font-size: .92rem; } }
+@media (max-width: 1100px) and (min-width: 981px) { .brand-text small { display: none; } .site-nav { gap: 13px; } .site-nav a { font-size: .88rem; } }
 
 /* ---------- Antes de reservar: señales, carretera de cancelaciones y ticket ---------- */
 .rules-signs { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 40px; }
@@ -822,3 +822,20 @@ button.cromo-photo:focus-visible { outline: 3px solid var(--orange); outline-off
   .header-actions { gap: 6px; }
   .lang-switch summary { padding-left: 6px; padding-right: 6px; }
 }
+
+/* ---------- Apartado «Cómo funciona» en la portada ---------- */
+.howto-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
+.howto-video { position: relative; display: block; border-radius: 8px; overflow: hidden; background: var(--sea-deep); }
+.howto-video img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; transition: transform .6s var(--ease); }
+.howto-video:hover img { transform: scale(1.02); }
+.howto-video .vid-btn { width: 84px; height: 84px; margin: -42px 0 0 -42px; background: var(--sun); }
+.howto-video .vid-btn svg { width: 36px; height: 36px; fill: var(--ink); }
+.howto-video:hover .vid-btn { transform: scale(1.07); }
+.howto-list { list-style: none; margin: 20px 0 26px; padding: 0; border-top: 1px solid var(--ink); }
+.howto-list a { display: grid; grid-template-columns: 58px 1fr; align-items: center; min-height: 46px; border-bottom: 1px solid var(--line); color: var(--ink); font-weight: 600; text-decoration: none; }
+.howto-list a:hover { color: var(--orange); }
+.howto-list .num { color: var(--ink-3); font-weight: 500; }
+.howto-act { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin: 0; }
+.howto-act small { color: var(--ink-3); font-size: .95rem; }
+@media (max-width: 900px) { .howto-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (prefers-reduced-motion: reduce) { .howto-video img, .howto-video .vid-btn { transition: none; } }
