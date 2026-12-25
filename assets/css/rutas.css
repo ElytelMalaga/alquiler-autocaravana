@@ -1,6 +1,9 @@
 /* Rutas: buscador, mapa de España y planificador de 3 a 10 días */
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.esc { display: block; width: 100%; height: 100%; }
+.esc { display: block; width: 100%; height: 100%; overflow: hidden; background: #cfe6ee; }
+.esc img { display: none; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; }
+:root:not(:has([data-e])) .esc .e-v, [data-e="p"] .esc .e-p, [data-e="v"] .esc .e-v, [data-e="o"] .esc .e-o, [data-e="i"] .esc .e-i { display: block; }
+@media (prefers-reduced-motion: no-preference) { .esc img { animation: esc-ve .45s ease-out; } @keyframes esc-ve { from { opacity: 0; } } }
 .c0{fill:color-mix(in srgb,var(--c0) var(--m0,100%),var(--t0,#fff))}.c1{fill:color-mix(in srgb,var(--c1) var(--m1,100%),var(--t1,#fff))}.c2{fill:color-mix(in srgb,var(--c2) var(--m2,100%),var(--t2,#fff))}.c3{fill:color-mix(in srgb,var(--c3) var(--m3,100%),var(--t3,#fff))}.c4{fill:color-mix(in srgb,var(--c4) var(--m4,100%),var(--t4,#fff))}.c5{fill:var(--c5)}.frio .c4{fill:color-mix(in srgb,var(--c4) var(--mf,var(--m4,100%)),var(--tf,var(--t4,#fff)))}.frio{--nv:var(--ns,0)}.hoja{fill:var(--hj,#2f7a55)}.pin{fill:var(--pi,#2f7a55)}.nv{opacity:var(--nv,0)}.fl{opacity:var(--fl,0)}.hj{opacity:var(--ho,0)}.nv,.fl,.hj{transition:opacity .5s}.c0,.c1,.c2,.c3,.c4,.c5,.hoja{transition:fill .5s}
 [data-e="v"]{--m0:100%;--m1:100%;--m2:100%;--m3:100%;--m4:100%;--mf:100%;--hj:#2f7a55;--pi:#2f7a55;--fl:0;--ho:0;--ns:0}
 [data-e="p"]{--m0:70%;--t0:#d8f0ea;--m1:72%;--t1:#fff0b8;--m2:76%;--t2:#8fc7a0;--m3:100%;--t3:#fff;--m4:46%;--t4:#93cc6b;--mf:46%;--tf:#93cc6b;--hj:#4c9a5a;--pi:#3c8a57;--fl:1;--ho:0;--ns:0}
