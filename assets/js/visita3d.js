@@ -8,7 +8,7 @@
     raiz.classList.add('v3-carga'); b.disabled = true;
     try {
       const c = document.createElement('canvas'); if (!c.getContext('webgl2')) throw new Error('sin webgl');
-      const m = await import(base + 'visor.js?v=23'); const v = await m.abrir(raiz, base); window.visita3d = v; raiz.querySelector('canvas').focus({ preventScroll: true }); return v;
+      const m = await import(base + 'visor.js?v=24'); const v = await m.abrir(raiz, base); window.visita3d = v; raiz.querySelector('canvas').focus({ preventScroll: true }); return v;
     } catch (e) { console.warn('visita 3D', e); raiz.classList.remove('v3-carga', 'v3-on'); raiz.classList.add('v3-sin'); aviso.hidden = false; return null; }
   })();
   aviso.querySelector('.v3-x').addEventListener('click', () => { aviso.hidden = true; });

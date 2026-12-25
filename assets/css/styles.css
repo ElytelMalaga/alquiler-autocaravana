@@ -532,11 +532,23 @@ button.cromo-photo:focus-visible { outline: 3px solid var(--orange); outline-off
 @media (max-width: 860px) { .contact-grid { grid-template-columns: minmax(0, 1fr); } }
 
 /* ---------- Banda final ---------- */
-.cta-band { position: relative; color: #fff; overflow: hidden; background: var(--ink); }
-.cta-band > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .55; }
-.cta-band .wrap { position: relative; padding: clamp(72px, 11vw, 140px) 0; }
+.cta-band { position: relative; background: linear-gradient(var(--fondo, var(--stone)), #d9eaf1); }
+.cta-band .wrap { position: relative; padding: clamp(64px, 9vw, 116px) 0 clamp(8px, 2vw, 24px); }
 .cta-band h2 { max-width: 16ch; }
-.cta-band p { font-size: 1.15rem; max-width: 46ch; color: rgba(255,255,255,.9); }
+.cta-band p { font-size: 1.15rem; max-width: 46ch; color: var(--ink-2); }
+/* paisaje del final de cada página: la sierra sale del color de la sección anterior, sin corte */
+.pie-esc { position: relative; margin-top: -1px; overflow: hidden; background: linear-gradient(var(--fondo, var(--stone)), #d9eaf1 62%); line-height: 0; }
+.pie-esc div { position: relative; left: 50%; width: max(100%, 1100px); translate: -50% 0; aspect-ratio: 1600 / 380; background: url(../img/pie.webp) 50% 100% / 100% 100% no-repeat; }
+.navidad .pie-esc div { background-image: url(../img/pie-navidad.webp); }
+.pie-esc .pl { display: none; position: absolute; inset: 0; width: 100%; height: 100%; } .navidad .pie-esc .pl { display: block; }
+.pie-esc .pv { position: absolute; bottom: 4.1%; left: 0; width: 13%; height: auto; aspect-ratio: 520 / 164; animation: pie-pasa 46s linear infinite; }
+@keyframes pie-pasa { from { transform: translateX(-110%); } to { transform: translateX(780%); } }
+@media (prefers-reduced-motion: reduce) { .pie-esc .pv { animation: none; left: 42%; } }
+@media print { .pie-esc { display: none; } }
+/* cuneta: une la carretera de la portada con la sección siguiente */
+.v3-sec { position: relative; padding-top: clamp(150px, 17vw, 270px); background: linear-gradient(rgb(52 66 88 / calc(var(--n, 0) * .92)) clamp(60px, 7vw, 120px), rgb(52 66 88 / 0) clamp(146px, 16.5vw, 264px)), linear-gradient(#f4ecd9, #fff clamp(260px, 30vw, 460px)); }
+.v3-sec::before { content: ""; position: absolute; left: 0; top: 0; width: 100%; height: max(14.375vw, 158px); translate: 0 -12.6%; background: url(../img/cuneta.webp) 50% 0 / max(100%, 1100px) 100% no-repeat; filter: brightness(calc(1 - var(--n, 0) * .52)) saturate(calc(1 - var(--n, 0) * .3)); pointer-events: none; }
+.v3-sec > .wrap { position: relative; }
 .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
 
 /* ---------- Pie ---------- */

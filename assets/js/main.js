@@ -9,7 +9,18 @@
   const nm = new Date().getMonth(), yo = document.currentScript;
   if (yo && (nm === 11 || (nm === 0 && new Date().getDate() < 8))) {
     const l = document.createElement('link'), n = document.createElement('script');
-    l.rel = 'stylesheet'; l.href = new URL('../css/navidad.css?v=2', yo.src).href; l.onload = () => document.body.append(n); n.src = new URL('navidad.js?v=2', yo.src).href; document.head.append(l);
+    l.rel = 'stylesheet'; l.href = new URL('../css/navidad.css?v=3', yo.src).href; l.onload = () => document.body.append(n); n.src = new URL('navidad.js?v=3', yo.src).href; document.head.append(l);
+  }
+  // Paisaje del final de la página: recoge el color de la última sección para que no haya corte
+  const pieW = document.querySelector('.site-footer');
+  if (pieW && yo) {
+    const im = f => new URL('../img/' + f, yo.src).href, nav = nm === 11 || (nm === 0 && new Date().getDate() < 8), e = document.createElement('div'), cta = document.querySelector('.cta-band');
+    const color = n => { for (; n && n !== document.body; n = n.previousElementSibling || n.parentElement) { const u = n.tagName === 'MAIN' || n.tagName === 'ARTICLE' ? n.lastElementChild || n : n, c = getComputedStyle(u).backgroundColor; if (!/, 0\)$|transparent/.test(c)) return c; } return '#fff'; };
+    e.className = 'pie-esc'; e.setAttribute('aria-hidden', 'true');
+    e.innerHTML = `<div>${nav ? `<img class="pl" src="${im('pie-luces.svg')}" alt="" width="1600" height="380" loading="lazy">` : ''}<img class="pv" src="${im(nav ? 'kronos-pie-navidad.svg' : 'kronos-pie.svg')}" alt="" width="520" height="164" loading="lazy"></div>`;
+    if (cta) { cta.style.setProperty('--fondo', color(cta.previousElementSibling)); e.style.setProperty('--fondo', '#d9eaf1'); }
+    else e.style.setProperty('--fondo', color(pieW.previousElementSibling));
+    pieW.before(e);
   }
   const C = window.RUTA340;
   const $ = (s, el = document) => el.querySelector(s);
