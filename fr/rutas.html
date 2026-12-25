@@ -2,6 +2,8 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.tile.openstreetmap.org; font-src 'self'; connect-src 'self'; media-src 'self'; worker-src 'none'; frame-src 'none'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Itinéraires en camping-car depuis Málaga : Cadix, Portugal, Almería, Séville et plus | Ruta 340</title>
   <meta name="description" content="13 itinéraires en camping-car depuis Mijas (Málaga), planifiés jour par jour : Costa de la Luz, Doñana, Algarve, Lisbonne, Cabo de Gata, Murcie, Cordoue et Séville, Estrémadure, villages blancs, Grenade, Cazorla et escapades de 3 jours. Avec carte et campings.">
@@ -30,7 +32,7 @@
   <link rel="manifest" href="../site.webmanifest">
   <link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="../assets/js/vendor/leaflet/leaflet.css">
   <link rel="stylesheet" href="../assets/css/styles.css?v=14">
 
   <script type="application/ld+json">
@@ -944,8 +946,8 @@
 
 <script src="../assets/js/config.js"></script>
 <script src="../assets/js/i18n.js"></script>
-<script src="../assets/js/main.js?v=6"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
-<script src="../assets/js/rutas.js"></script>
+<script src="../assets/js/main.js?v=7"></script>
+<script src="../assets/js/vendor/leaflet/leaflet.js"></script>
+<script src="../assets/js/rutas-idiomas.js"></script>
 </body>
 </html>

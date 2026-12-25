@@ -1,5 +1,10 @@
 (function () {
   'use strict';
+  // Si otra web mete la nuestra dentro de la suya, no se muestra: solo un enlace a la dirección buena
+  if (window.top !== window.self) {
+    let propia = false; try { propia = window.top.location.origin === location.origin; } catch (e) { /* es de otra web */ }
+    if (!propia) { const l = document.createElement('a'); l.href = 'https://alquiler-autocaravana.com/'; l.target = '_top'; l.textContent = 'alquiler-autocaravana.com'; l.style.cssText = 'display:block;padding:3rem;text-align:center'; document.body.replaceChildren(l); return; }
+  }
   // Decoración de Navidad: sale sola el 1 de diciembre y se quita el 8 de enero
   const nm = new Date().getMonth(), yo = document.currentScript;
   if (yo && (nm === 11 || (nm === 0 && new Date().getDate() < 8))) {
@@ -141,7 +146,7 @@
           }
         }
         const f = document.createElement('iframe');
-        f.src = `https://www.tiktok.com/player/v1/${b.dataset.tiktok}?autoplay=1&description=0&music_info=0&rel=0`;
+        f.src = `https://www.tiktok.com/player/v1/${encodeURIComponent(b.dataset.tiktok)}?autoplay=1&description=0&music_info=0&rel=0`;
         f.title = b.getAttribute('aria-label');
         f.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
         f.allowFullscreen = true;

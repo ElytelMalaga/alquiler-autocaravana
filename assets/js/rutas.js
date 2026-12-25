@@ -91,7 +91,7 @@
     });
     $('#ru-cp').addEventListener('click', () => navigator.clipboard?.writeText(location.href).then(() => aviso(X.copiado), () => {})); $('#ru-pr').addEventListener('click', () => print());
     pinta();
-    const carga = () => { const c = document.createElement('link'); c.rel = 'stylesheet'; c.href = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css'; document.head.append(c); const s = document.createElement('script'); s.src = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js';
+    const carga = () => { const c = document.createElement('link'); c.rel = 'stylesheet'; c.href = '/assets/js/vendor/leaflet/leaflet.css'; document.head.append(c); const s = document.createElement('script'); s.src = '/assets/js/vendor/leaflet/leaflet.js';
       s.onload = () => { map = L.map('mapa', { scrollWheelZoom: false }); L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(map); capa = L.layerGroup().addTo(map); dibuja([0, ...sel.map(x => x[0]), 0]); }; document.head.append(s); };
     new IntersectionObserver((e, o) => { if (e.some(x => x.isIntersecting)) { o.disconnect(); carga(); } }, { rootMargin: '400px' }).observe($('#mapa'));
   }
