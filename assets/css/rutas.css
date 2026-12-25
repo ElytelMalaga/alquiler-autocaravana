@@ -171,23 +171,50 @@
 @media (max-width: 760px) { .rm-g { grid-template-columns: none; grid-template-rows: repeat(2, auto); grid-auto-flow: column; grid-auto-columns: min(44%, 210px); gap: 12px; margin-inline: calc(var(--gutter) * -1); padding: 0 var(--gutter) 8px; overflow-x: auto; scroll-snap-type: x proximity; scroll-padding: var(--gutter); } .rm { scroll-snap-align: start; } }
 
 /* Felicitación de Navidad y Año Nuevo */
-.fiestas { position: relative; overflow: hidden; background: #041c2e; color: #fff; min-height: max(490px, 32.5vw); display: flex; align-items: flex-start; }
+/* El cielo sigue la hora real de Mijas: assets/…/index.html pone --sx/--sy (sol), --mx/--my (luna), --n (noche), --g (hora dorada) y --c1…3 (colores) */
+.fiestas { position: relative; overflow: hidden; background: linear-gradient(var(--c1, #0a4a6e), var(--c2, #14709a) 42%, var(--c3, #8fd0e2) 68%); color: #fff; min-height: max(540px, 37vw); display: flex; align-items: flex-start; --alto: 31.95vw; }
 .fiestas[hidden] { display: none; }
-.fiestas::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 12px; background: linear-gradient(#e9ddc4 0 4px, #7d8b90 4px 6px, #55656c 6px); }
-.fiestas:not([hidden]) ~ .hero2::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 26px; background: linear-gradient(rgba(3, 26, 42, .5), transparent); }
-.fi-esc { position: absolute; left: 0; bottom: 0; width: 100%; height: auto; }
-.fi-luz { position: absolute; left: 0; top: 0; width: 100%; height: 100px; }
-.fi-luz .hilo { fill: none; stroke: #20303c; stroke-width: 1.6; } .fi-luz .vid { fill: #ffd36b; } .fi-luz .halo { fill: #ffc23d; opacity: .26; }
+.fiestas::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgba(4, 38, 62, .62), rgba(4, 38, 62, .42) 30%, transparent 56%); opacity: calc(1 - var(--n, 0) * .75); -webkit-mask-image: linear-gradient(#000 60%, transparent 80%); mask-image: linear-gradient(#000 60%, transparent 80%); pointer-events: none; }
+.fi-cielo, .fi-est { position: absolute; inset: 0; }
+.fi-est { background: url(../img/estrellas.svg) 50% 0 / max(1440px, 100%) auto no-repeat; opacity: var(--n, 0); -webkit-mask-image: linear-gradient(90deg, rgba(0, 0, 0, .3) 34%, #000 52%); mask-image: linear-gradient(90deg, rgba(0, 0, 0, .3) 34%, #000 52%); }
+.fi-arco { position: absolute; left: 43%; right: 4%; top: 122px; bottom: calc(var(--alto) * .39); }
+.fi-astro { position: absolute; width: 230px; aspect-ratio: 1; margin: -115px; display: none; }
+.fi-sol { left: calc(var(--sx) * 100%); bottom: calc(var(--sy) * 100%); margin-bottom: -115px; background: url(../img/sol.svg) 50% / contain no-repeat; }
+.fi-luna { left: calc(var(--mx) * 100%); bottom: calc(var(--my) * 100%); background: url(../img/luna.svg) 50% / contain no-repeat; opacity: calc(.35 + var(--n, 1) * .65); }
+[data-cielo*="s"] .fi-sol, [data-cielo*="l"] .fi-luna { display: block; }
+.fi-esc { position: absolute; left: 0; bottom: 0; width: 100%; aspect-ratio: 1440 / 460; }
+.fi-esc i, .falda i { position: absolute; inset: 0; background: 0 0 / 100% 100% no-repeat; }
+[data-cielo*="d"] .fi-esc .d { background-image: url(../img/fiestas-dia.svg); }
+[data-cielo*="n"] .fi-esc .n { background-image: url(../img/fiestas.svg); opacity: var(--n); }
+.fi-esc .o { background: linear-gradient(transparent 30%, #ff8a3d 72%, transparent 96%); mix-blend-mode: soft-light; opacity: calc(var(--g, 0) * .75); }
+/* La ladera baja desde el pueblo y se funde con la portada: una sola estampa */
+.falda { display: none; position: absolute; left: 0; top: 0; width: 100%; aspect-ratio: 1440 / 300; pointer-events: none; }
+.fiestas:not([hidden]) ~ .hero2 .falda { display: block; }
+[data-cielo*="d"] .falda .d { background-image: url(../img/falda.svg); }
+[data-cielo*="n"] .falda .n { background-image: url(../img/falda-noche.svg); opacity: var(--n); }
+.fiestas:not([hidden]) ~ .hero2 { margin-top: -1px; padding-top: clamp(96px, 10.5vw, 170px); }
+.fiestas:not([hidden]) ~ .hero2 .hero2-sol { display: none; }
+.fiestas:not([hidden]) ~ .hero2::before { content: ""; position: absolute; inset: 0; z-index: 1; background: 100% 100% / cover no-repeat; opacity: var(--n); pointer-events: none; }
+[data-cielo*="n"] .fiestas:not([hidden]) ~ .hero2::before { background-image: url(../img/portada-noche.svg); }
+.fiestas:not([hidden]) ~ .hero2::after { content: ""; position: absolute; inset: 40% 0 0; z-index: 1; background: linear-gradient(transparent, rgba(255, 138, 61, .5) 40%, rgba(255, 138, 61, .2)); mix-blend-mode: soft-light; opacity: var(--g, 0); pointer-events: none; }
+.hero2 .falda { z-index: 1; } .hero2 .hero2-grid { z-index: 2; }
+.fi-luz { z-index: 2; position: absolute; left: 0; top: 0; width: 100%; height: 100px; }
+.fi-luz .hilo { fill: none; stroke: #20303c; stroke-width: 1.6; } .fi-luz .vid { fill: #ffd36b; } .fi-luz .halo { fill: #ffc23d; opacity: calc(.08 + var(--n, 1) * .2); }
 .bom { animation: luz 3.2s ease-in-out infinite; } .bom:nth-of-type(3n) .vid { fill: #ff9a62; } .bom:nth-of-type(3n+1) .vid { fill: #fff0c4; }
 .tit { animation: luz 4.5s ease-in-out infinite; }
 @keyframes luz { 0%, 100% { opacity: 1; } 50% { opacity: .62; } }
 
-.fiestas .wrap { position: relative; flex: none; padding-top: clamp(82px, 6.4vw, 112px); padding-bottom: 60px; }
+.fiestas .wrap { z-index: 2; position: relative; flex: none; padding-top: clamp(82px, 6.4vw, 112px); padding-bottom: 60px; }
 .fi-tx { max-width: 27rem; } .fi-tx h2 { font-size: clamp(2.7rem, 5vw, 4.4rem); line-height: 1; letter-spacing: -.03em; margin: 0; color: #fff; white-space: nowrap; }
 .fi-ano { font: 700 clamp(1.15rem, 2vw, 1.5rem)/1.25 var(--f-display); color: var(--sun); margin: 8px 0 12px; } .fi-tx p:last-child { margin: 0; font-size: 1.06rem; line-height: 1.55; color: rgba(255, 255, 255, .94); }
 @media (max-width: 980px) { .rh-g { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 1000px) { .fiestas { min-height: 0; background: #041c2e; } .fiestas .wrap { padding-top: 78px; padding-bottom: 356px; } .fi-esc { inset: auto auto 0 calc(50% - 1090px); width: 1440px; max-width: none; height: 460px; -webkit-mask-image: linear-gradient(transparent 60px, #000 150px); mask-image: linear-gradient(transparent 60px, #000 150px); } }
-@media (min-width: 600px) and (max-width: 1000px) { .fi-esc { left: auto; right: 0; } .fi-tx { max-width: 34rem; } }
+@media (max-width: 1000px) {
+  .fiestas { min-height: 0; --alto: 460px; } .fiestas .wrap { padding-top: 78px; padding-bottom: 424px; }
+  .fiestas::before { background: linear-gradient(rgba(4, 38, 62, .55), rgba(4, 38, 62, .45) 32%, transparent 41%); }
+  .fi-est { -webkit-mask-image: linear-gradient(rgba(0, 0, 0, .35) 38%, #000 50%); mask-image: linear-gradient(rgba(0, 0, 0, .35) 38%, #000 50%); }
+  .fi-esc, .falda { left: calc(50% - 1090px); width: 1440px; } .falda { -webkit-mask-image: linear-gradient(#000 30%, transparent 62%); mask-image: linear-gradient(#000 30%, transparent 62%); } .fi-arco { left: 9%; right: 9%; top: auto; bottom: 200px; height: 158px; } .fi-astro { width: 150px; margin: -75px; } .fi-sol { margin-bottom: -75px; }
+}
+@media (min-width: 600px) and (max-width: 1000px) { .fi-esc, .falda { left: auto; right: 0; } .fi-tx { max-width: 34rem; } }
 @media (max-width: 620px) { .rh-g { gap: 12px; } .rh-t { padding: 10px 11px 12px; } .rh-t strong { font-size: 1.02rem; } .rh .rc-dias { right: 8px; padding: 4px 7px 5px; font-size: .72rem; } .rh .rc-dias b { font-size: 1rem; } .rh-f .hitos { width: 100%; } .hito-r { flex: 1 1 0; } .hito-r .hito-b { width: 100%; } }
 @media (prefers-reduced-motion: reduce) { .bom, .van, .ib-r.si .ib-l { animation: none; } }
 @media (min-width: 1001px) { .fi-tx .fi-ano { width: max-content; max-width: 34rem; } }
@@ -208,3 +235,4 @@
 .es-r { font-size: .95rem; color: var(--ink-2); } .es-r small { white-space: nowrap; } .es .ru-l { margin-top: auto; padding: 0; align-self: flex-start; }
 @media (max-width: 760px) { .est { display: grid; grid-template-columns: 1fr 1fr; width: 100%; } .est button, .rh-f .est span { justify-content: center; } .ru-mando .est { grid-template-columns: repeat(4, 1fr); } .ru-mando .est button { padding: 0 4px; font-size: .84rem; } .ru-mando .est .ico { display: none; } }
 @media print { .ru-ests { display: none; } }
+@media (max-width: 760px) { .fiestas:not([hidden]) ~ .hero2 { padding-top: 118px; } .fiestas:not([hidden]) ~ .hero2::before { inset: auto 0 0; min-height: 420px; aspect-ratio: 16 / 10; } }
