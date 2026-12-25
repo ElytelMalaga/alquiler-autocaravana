@@ -74,12 +74,28 @@
   /* ---------- Cookies ---------- */
   const KEY = 'ruta340-cookies';
   const getConsent = () => { try { return JSON.parse(localStorage.getItem(KEY)); } catch (e) { return null; } };
-  function setConsent(externos) {
-    const v = { tecnicas: true, externos, fecha: new Date().toISOString() };
+  // estadísticas: solo existen si hay identificador en config.js y la persona las acepta
+  const GA = /^G-[A-Z0-9]{4,}$/.test(C.ga || '') ? C.ga : '';
+  const RAIZ = document.currentScript ? document.currentScript.src.replace(/main\.js.*$/, '') : 'assets/js/';
+  function setConsent(externos, estadisticas) {
+    const v = { tecnicas: true, externos, estadisticas: !!(GA && estadisticas), fecha: new Date().toISOString() };
     try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (e) { /* sin almacenamiento */ }
     applyConsent(v);
   }
-  function applyConsent(v) { if (v && v.externos) loadMaps(); }
+  function applyConsent(v) {
+    if (v && v.externos) loadMaps();
+    if (!GA) return;
+    window['ga-disable-' + GA] = !v.estadisticas;
+    if (v.estadisticas) {
+      if (!window.r340medida && !$('#r340-medida')) { const s = document.createElement('script'); s.id = 'r340-medida'; s.src = RAIZ + 'medida.js?v=1'; document.head.appendChild(s); }
+    } else {
+      // al retirar el permiso se borran las cookies de estadística
+      document.cookie.split(';').map(c => c.split('=')[0].trim()).filter(n => /^_ga/.test(n)).forEach(n => {
+        ['', location.hostname, '.' + location.hostname.replace(/^www\./, '')].forEach(d => { document.cookie = `${n}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/${d ? '; domain=' + d : ''}`; });
+      });
+    }
+  }
+  const medir = d => { if (GA) document.dispatchEvent(new CustomEvent('ruta340:medir', { detail: d })); };
   function loadMaps() {
     $$('[data-map-src]').forEach(box => {
       if (box.dataset.loaded) return;
@@ -87,26 +103,29 @@
       box.innerHTML = `<iframe src="${box.dataset.mapSrc}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="${T.mapTitle}"></iframe>`;
     });
   }
-  const banner = $('#cookie-banner');
+  const banner = $('#cookie-banner'), ckEst = $('#ck-estad');
   function showBanner(expanded) {
     if (!banner) return;
     const c = getConsent();
     $('#ck-externos').checked = !!(c && c.externos);
+    if (ckEst) ckEst.checked = !!(c && c.estadisticas);
     banner.classList.toggle('expanded', !!expanded);
     banner.hidden = false;
   }
   if (banner) {
     const close = () => { banner.hidden = true; };
-    $('#ck-accept').addEventListener('click', () => { setConsent(true); close(); });
-    $('#ck-reject').addEventListener('click', () => { setConsent(false); close(); });
-    $('#ck-save').addEventListener('click', () => { setConsent($('#ck-externos').checked); close(); });
+    $('#ck-accept').addEventListener('click', () => { setConsent(true, true); close(); });
+    $('#ck-reject').addEventListener('click', () => { setConsent(false, false); close(); });
+    $('#ck-save').addEventListener('click', () => { setConsent($('#ck-externos').checked, ckEst && ckEst.checked); close(); });
     $('#ck-config').addEventListener('click', () => banner.classList.toggle('expanded'));
     const c = getConsent();
-    if (c) applyConsent(c); else showBanner(false);
+    if (c) applyConsent(c);
+    // quien eligió antes de que hubiera estadísticas no las ha aceptado: se le pregunta
+    if (!c || (ckEst && c.estadisticas === undefined)) showBanner(false);
   }
   $$('[data-cookie-settings]').forEach(b => b.addEventListener('click', e => { e.preventDefault(); showBanner(true); }));
   $$('[data-load-map]').forEach(b => b.addEventListener('click', () => {
-    setConsent(true);
+    setConsent(true, (getConsent() || {}).estadisticas);
     if (banner) banner.hidden = true;
   }));
 
@@ -457,6 +476,7 @@
       <div class="sum-sub"><span>${T.km}</span><span>${q.days >= C.kmIlimitadoDesde ? T.kmUnlimited : C.kmAlquilerCorto.toLocaleString(LOC) + ' km'}</span></div>
       ${q.ok ? '' : `<p class="alert">${T.minAlert(T.season[q.minId], q.min, q.min - q.days)}</p>`}`;
     form.hidden = !q.ok;
+    medir({ que: 'precio', dias: q.days, mes: start.getMonth() + 1, temporada: q.lines.map(l => l.s).join('+'), ok: q.ok });
     summaryBody.classList.remove('sum-reveal');
     void summaryBody.offsetWidth;
     summaryBody.classList.add('sum-reveal');
@@ -466,6 +486,7 @@
     e.preventDefault();
     if (!current || !current.ok) return;
     const via = e.submitter ? e.submitter.value : 'whatsapp';
+    medir({ que: 'reserva', via, dias: current.days, mes: start.getMonth() + 1 });
     const f = new FormData(form);
     const text = [
       T.msg.intro,
@@ -502,6 +523,7 @@
       const clash = busy.has(keyOf(a)) ? a : firstBusyBetween(a, b);
       start = a; end = clash ? null : b;
       view = new Date(a.getFullYear(), a.getMonth(), 1);
+      if (clash) medir({ que: 'ocupado', mes: a.getMonth() + 1 });
       if (clash) msg(T.clash(fmt(clash, { day: 'numeric', month: 'long' })), 'error');
       else msg('');
       if (clash && busy.has(keyOf(a))) start = null;

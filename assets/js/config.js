@@ -63,6 +63,10 @@ window.RUTA340 = {
   googleCid: '11279896259264345689',
   googleBusqueda: 'Autocaravanas Ruta 340 Mijas',
 
+  // ESTADÍSTICAS DE GOOGLE (Analytics). No lo cambies a mano: también hay que cambiar el aviso
+  // de cookies y los textos legales. Se activa y se quita con estadisticas.py
+  ga: '',
+
   // Mensaje que aparece ya escrito al pulsar el botón flotante de WhatsApp
   whatsappMensaje: 'Hola, quería información sobre el alquiler de la autocaravana.',
 
