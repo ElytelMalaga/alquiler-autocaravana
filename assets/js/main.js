@@ -1,5 +1,11 @@
 (function () {
   'use strict';
+  // Decoración de Navidad: sale sola el 1 de diciembre y se quita el 8 de enero
+  const nm = new Date().getMonth(), yo = document.currentScript;
+  if (yo && (nm === 11 || (nm === 0 && new Date().getDate() < 8))) {
+    const l = document.createElement('link'), n = document.createElement('script');
+    l.rel = 'stylesheet'; l.href = new URL('../css/navidad.css?v=2', yo.src).href; l.onload = () => document.body.append(n); n.src = new URL('navidad.js?v=2', yo.src).href; document.head.append(l);
+  }
   const C = window.RUTA340;
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -25,6 +31,15 @@
       nav.classList.remove('open');
       toggle.setAttribute('aria-expanded', 'false');
     }));
+  }
+  const mas = $('.nav-mas');
+  if (mas) {
+    const boton = $('.nav-mas-b', mas);
+    const poner = v => { mas.classList.toggle('open', v); boton.setAttribute('aria-expanded', v); };
+    boton.addEventListener('click', () => poner(!mas.classList.contains('open')));
+    document.addEventListener('click', e => { if (!mas.contains(e.target) || e.target.closest('a')) poner(false); });
+    mas.addEventListener('keydown', e => { if (e.key === 'Escape') { poner(false); boton.focus(); } });
+    mas.addEventListener('focusout', e => { if (e.relatedTarget && !mas.contains(e.relatedTarget)) poner(false); });
   }
   const header = $('.site-header');
   const onScroll = () => header && header.classList.toggle('scrolled', window.scrollY > 10);
@@ -227,8 +242,8 @@
     if (box) {
       const esc = s => String(s || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
       // Las rutas de viajeros.js son relativas a la raíz de la web; las páginas traducidas viven en /en/, /de/…
-      const me = document.querySelector('script[src$="assets/js/main.js"]');
-      const root = me ? me.getAttribute('src').replace('assets/js/main.js', '') : '';
+      const me = document.querySelector('script[src*="assets/js/main.js"]');
+      const root = me ? me.getAttribute('src').split('assets/js/main.js')[0] : '';
       const fix = f => (f && !/^(https?:|\/|\.\.\/)/.test(f)) ? root + f : f;
       // Cada viajero puede tener una foto (foto) o varias (fotos: [...]); la primera es la del cromo
       list.forEach(v => { v._fotos = [].concat(v.fotos || [], v.foto || []).filter(Boolean).filter((f, i, a) => a.indexOf(f) === i).map(fix); });

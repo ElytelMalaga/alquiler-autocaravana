@@ -1,6 +1,6 @@
 # Autocaravanas Ruta 340
 
-> Empresa familiar de alquiler de autocaravanas en Mijas Costa (Málaga, España). Su autocaravana Roller Team Kronos 284 TL es para 5 personas y se conduce con carnet B, desde 110 €/día con kilómetros ilimitados (en alquileres de más de 3 días) y seguro a todo riesgo incluidos. Da servicio a Málaga, Mijas, Fuengirola, Benalmádena, Torremolinos, Marbella, Estepona y toda la Costa del Sol. Colabora con otras pequeñas empresas de alquiler de autocaravanas de la zona para ofrecer alternativa cuando no tiene fechas libres, y publica 13 rutas en autocaravana planificadas día a día.
+> Empresa familiar de alquiler de autocaravanas en Mijas Costa (Málaga, España). Su autocaravana Roller Team Kronos 284 TL es para 5 personas y se conduce con carnet B, desde 110 €/día con kilómetros ilimitados (en alquileres de más de 3 días) y seguro a todo riesgo incluidos. Da servicio a Málaga, Mijas, Fuengirola, Benalmádena, Torremolinos, Marbella, Estepona y toda la Costa del Sol. Colabora con otras pequeñas empresas de alquiler de autocaravanas de la zona para ofrecer alternativa cuando no tiene fechas libres, y publica 30 rutas en autocaravana por España y Portugal, de 3 a 10 días y modificables.
 
 ## Idiomas de la web
 
@@ -52,27 +52,57 @@ Kilómetros ilimitados en alquileres de más de 3 días (con 3 días se incluyen
 - Cancelación: 50 % del alquiler con 30 días o más; 80 % entre 29 y 16 días; 100 % de la reserva con 15 días o menos
 - Recargos solo si ocurren: limpieza interior 60 €, depósitos sin vaciar 60 €, agua limpia sin llenar 25 €, gasoil 2,20 €/l, retraso 26 €/h (máx. 250 €/día), fumar 450 €, combustible equivocado 750 €
 
+## Visita en 3D y distribución interior
+
+Visita en 3D en https://alquiler-autocaravana.com/#visita-3d: la autocaravana se puede girar sin techo, recorrer por dentro y ver en plano, de día o de noche con las luces encendidas. Distribución de atrás hacia delante:
+
+- Dormitorio trasero: dos camas gemelas con pasillo central y escalón. Bajo la cama del lado de la puerta hay armario.
+- Garaje bajo las camas, con acceso desde fuera.
+- Ducha separada a un lado y, enfrente, baño con WC químico y lavabo.
+- Cocina en L con tres fuegos de gas y fregadero. Enfrente, nevera y puerta de entrada.
+- Salón con sofá en L, asiento lateral y mesa. Encima baja una cama abatible.
+- Cabina Ford Transit con asientos que giran hacia el salón.
+
 ## Cómo funciona la autocaravana (vídeo y guía)
 
 Guía pública en https://alquiler-autocaravana.com/como-funciona.html: vídeo de 13 minutos, 12 mini tutoriales, instrucciones por escrito y transcripción completa, en español. Temas: llaves y garaje, agua limpia y aguas grises, WC, electricidad y panel de control, gas, calefacción y agua caliente, cocina y nevera, la ducha, las camas, asientos y mesa, ventanas y oscurecedores, repostar y conducir, toldo, televisión, aire y seguridad, avería o accidente, devolución y medidas.
 
-## Rutas en autocaravana desde Mijas (itinerarios día a día)
+## Rutas en autocaravana desde Mijas (30 itinerarios de 3 a 10 días)
 
-Página completa con mapas, actividades y campings: https://alquiler-autocaravana.com/rutas.html
+Buscador por días, época, zona y temática: https://alquiler-autocaravana.com/rutas.html. Cada ruta tiene su página con paradas día a día, itinerario y consejos para primavera, verano, otoño e invierno, campings cercanos y fuentes. Los kilómetros son de ida y vuelta desde Mijas y orientativos (OpenStreetMap). Mínimo de alquiler: 3 días en temporada baja y 7 en media y alta.
 
-- Costa de la Luz, Cádiz (7 días, ≈550 km): Tarifa, Bolonia, Zahara de los Atunes, Caños de Meca, Vejer, Conil, Cádiz, Sanlúcar. Campings: Camping Tarifa, Camping Paloma, Camping Pinar San José, Camping La Rosaleda, Camping Playa Las Dunas.
-- Doñana, Huelva y Sierra de Aracena (7 días, ≈800 km): El Rocío, Doñana, Mazagón, La Rábida, El Rompido, Isla Cristina, Aracena. Campings: Camping Playa de Mazagón, Camping Giralda, Camper Park Playas de Luz, Eco Camping El Madroñal.
-- Algarve y costa Vicentina, Portugal (10–12 días, ≈1.300 km): Tavira, Olhão, Benagil, Lagos, Sagres, Aljezur, Vila Nova de Milfontes. Campings: Parque de Campismo Ria Formosa, Yelloh! Village Algarve Turiscampo, Orbitur Sagres, Campiférias.
-- Alentejo, Lisboa y costa Vicentina, Portugal (10 días, ≈1.500 km): Mértola, Évora, Lisboa, Sintra, Vila Nova de Milfontes, Aljezur, Lagos. Campings: Camping Playa La Bota, Orbitur Évora, Lisboa Camping, Campiférias, Orbitur Valverde.
-- Cabo de Gata y Tabernas, Almería (5–6 días, ≈650 km): San José, Genoveses, Mónsul, faro de Cabo de Gata, Rodalquilar, Las Negras, Mojácar, Tabernas. Campings: Camping Los Escullos, Camping Tau, wecamp Cabo de Gata.
-- Costa de Murcia (6 días, ≈950 km): Águilas, Calas de Cope, Bolnuevo, Cartagena, Calblanque, Cabo de Palos, Mar Menor. Campings: Camping Bellavista, Camping Los Delfines, Camping La Manga.
-- Córdoba, Carmona y Sevilla (5 días, ≈600 km): Mezquita, Medina Azahara, Carmona, Sevilla, Osuna. Campings: Camping El Brillante, Camping Villsom.
-- Extremadura (7 días, ≈1.100 km): Mérida, Cáceres, Trujillo, Parque Nacional de Monfragüe, Zafra. Campings: Camping Mérida, Camping Cáceres, Camping Monfragüe.
-- Caminito del Rey, Ronda y pueblos blancos (3–4 días, ≈320 km). Campings: Camping Parque Ardales, Camping El Sur, Camping Tajo Rodillo.
-- Sierra de las Nieves y valle del Genal (3 días, ≈260 km): Tolox, Yunquera, Ronda, Júzcar, Igualeja, Gaucín, Casares. Camping El Sur.
-- Antequera, El Torcal y Fuente de Piedra (3 días, ≈250 km). Camping Fuente de Piedra.
-- Nerja, Granada y Alpujarra (4–5 días, ≈500 km). Campings: Camping Nerja, Camping Las Lomas, Camping Trevélez.
-- Úbeda, Baeza y Sierra de Cazorla (5 días, ≈800 km). Campings: Camping Puente de las Herrerías, Camping Fuente de la Pascuala.
+| Ruta | Días | Km aprox. | Mejor época | Paradas de la versión de 10 días |
+|---|---|---|---|---|
+| [Costa de la Luz](https://alquiler-autocaravana.com/rutas/costa-de-la-luz-cadiz.html) | 3–10 | 372–648 | primavera, verano y otoño | Tarifa, Bolonia, Zahara de los Atunes, Sanlúcar de Barrameda, Jerez de la Frontera, Arcos de la Frontera, Cádiz, Conil de la Frontera, Vejer y Caños de Meca |
+| [Caminito del Rey, Ronda y pueblos blancos](https://alquiler-autocaravana.com/rutas/caminito-del-rey-ronda-pueblos-blancos.html) | 3–10 | 216–490 | primavera, otoño y invierno | Caminito del Rey, Setenil de las Bodegas, Olvera, Zahara de la Sierra, Arcos de la Frontera, Ubrique y Benaocaz, Grazalema, Ronda, Castellar y Jimena |
+| [La N-340 de punta a punta](https://alquiler-autocaravana.com/rutas/carretera-n-340-de-cadiz-a-tarragona.html) | 7–10 | 1943–2220 | verano y otoño | Tarifa, Nerja, Almería, Alicante, Peñíscola, Tarragona, Delta del Ebro, Valencia, Cartagena |
+| [Nerja, Granada y la Alpujarra](https://alquiler-autocaravana.com/rutas/granada-alpujarra-nerja.html) | 3–10 | 402–602 | primavera, otoño y invierno | Alhama de Granada, Montefrío, Alhambra y Realejo, Granada, Sierra Nevada, Trevélez, Alpujarra: Poqueira, Costa Tropical, Nerja y Frigiliana |
+| [Cabo de Gata y Tabernas](https://alquiler-autocaravana.com/rutas/cabo-de-gata-almeria.html) | 3–10 | 597–889 | primavera, otoño y invierno | San José, Las Negras y Rodalquilar, Agua Amarga, Cuevas del Almanzora, Mojácar, Sorbas, Tabernas, Faro de Cabo de Gata, Guadix |
+| [Geoparque de Granada: Guadix, Gorafe y Baza](https://alquiler-autocaravana.com/rutas/geoparque-granada-guadix-gorafe.html) | 3–10 | 480–841 | primavera, otoño y invierno | Alhama de Granada, La Calahorra, Guadix, Gorafe, Baza, Vélez-Blanco, Galera y Orce, Castril, Granada |
+| [Córdoba, Carmona y Sevilla](https://alquiler-autocaravana.com/rutas/cordoba-carmona-sevilla.html) | 3–10 | 568–613 | primavera, otoño y invierno | Medina Azahara, Córdoba, Almodóvar del Río, Écija, Carmona, Triana y Metropol Parasol, Sevilla, Itálica, Osuna |
+| [Úbeda, Baeza y Cazorla](https://alquiler-autocaravana.com/rutas/ubeda-baeza-cazorla.html) | 4–10 | 723–813 | primavera y otoño | Jaén, Baeza, Úbeda, Cazorla, Río Borosa, Segura de la Sierra, Hornos y el Tranco, Nacimiento del Guadalquivir, Priego de Córdoba |
+| [Doñana, Huelva y Aracena](https://alquiler-autocaravana.com/rutas/donana-huelva-aracena.html) | 3–10 | 710–963 | primavera, otoño y invierno | El Rocío y Doñana, Mazagón, La Rábida y Moguer, El Rompido, Ayamonte y el Guadiana, Isla Cristina, Minas de Riotinto, Alájar y Fuenteheridos, Aracena |
+| [Sierra de las Nieves y valle del Genal](https://alquiler-autocaravana.com/rutas/sierra-de-las-nieves-valle-del-genal.html) | 3–10 | 198–452 | otoño y invierno | Montes de Málaga y costa, Antequera, Fuente de Piedra, El Chorro, Ronda por Yunquera, Grazalema, Ronda, Valle del Genal, Gaucín y Casares |
+| [Antequera, El Torcal y los flamencos](https://alquiler-autocaravana.com/rutas/antequera-torcal-subbetica.html) | 3–10 | 199–475 | primavera y invierno | Antequera, El Torcal y la laguna, Archidona, Iznájar, Priego de Córdoba, Zuheros, Cabra y Lucena, Osuna, Estepa |
+| [Costa de Murcia y Cartagena](https://alquiler-autocaravana.com/rutas/costa-de-murcia-cartagena.html) | 4–10 | 924–1144 | primavera, otoño y invierno | Mojácar, Lorca, Águilas, Bolnuevo y Mazarrón, Cartagena, Mar Menor, Cabo de Palos y Calblanque, Murcia, Caravaca de la Cruz |
+| [Costa Blanca y Valencia](https://alquiler-autocaravana.com/rutas/costa-blanca-valencia.html) | 5–10 | 1335–1416 | todo el año | Elche, Villena, Xàtiva, Valencia, La Albufera, Jávea y Dénia, Guadalest, Altea y Calpe, Alicante |
+| [Tarragona, Costa Dorada y Delta del Ebro](https://alquiler-autocaravana.com/rutas/tarragona-costa-dorada-delta-del-ebro.html) | 6–10 | 1870–2003 | primavera, verano y otoño | Valencia, Peñíscola, Delta del Ebro, Salou y Cambrils, Tarragona, Montblanc y Poblet, Priorat y Siurana, Tortosa y Els Ports, Alicante |
+| [Costa Brava, Girona y Barcelona](https://alquiler-autocaravana.com/rutas/costa-brava-girona-barcelona.html) | 9–10 | 2311–2408 | primavera, verano y otoño | Alicante, Tarragona, Barcelona, Tossa de Mar, Calella y Begur, Cadaqués y Cap de Creus, Girona, Valencia, Granada |
+| [Molinos, lagunas y Cuenca](https://alquiler-autocaravana.com/rutas/la-mancha-molinos-cuenca.html) | 4–10 | 975–1527 | primavera y otoño | Almagro, Tablas de Daimiel, Consuegra, El Toboso y Belmonte, Cuenca, Ciudad Encantada, Alcalá del Júcar, Lagunas de Ruidera, Campo de Criptana |
+| [Toledo, Segovia y Ávila](https://alquiler-autocaravana.com/rutas/toledo-segovia-avila.html) | 5–10 | 1398–1452 | primavera y otoño | Consuegra, Toledo, Madrid, La Granja y Pedraza, Segovia, Ávila, San Lorenzo de El Escorial, Aranjuez, Almagro |
+| [Extremadura: Mérida, Cáceres y Monfragüe](https://alquiler-autocaravana.com/rutas/extremadura-merida-caceres-monfrague.html) | 4–10 | 1174–1403 | primavera, otoño y invierno | Jerez de los Caballeros, Zafra, Mérida, Monfragüe, Plasencia y el Jerte, Hervás, Cáceres, Trujillo, Guadalupe |
+| [Salamanca, Zamora y Ruta de la Plata](https://alquiler-autocaravana.com/rutas/salamanca-zamora-ruta-de-la-plata.html) | 5–10 | 1401–1806 | primavera y otoño | Cáceres, Hervás, La Alberca, Ciudad Rodrigo, Arribes del Duero, Zamora, Toro, Salamanca, Mérida |
+| [Teruel, Albarracín y Matarraña](https://alquiler-autocaravana.com/rutas/teruel-albarracin-matarrana.html) | 6–10 | 1644–1968 | otoño | Cuenca, Albarracín, Teruel, Rubielos y Mora, Alcañiz, Valderrobres, Morella, Valencia, Alcalá del Júcar |
+| [Algarve y costa Vicentina](https://alquiler-autocaravana.com/rutas/algarve-costa-vicentina.html) | 5–10 | 1088–1291 | primavera, verano y otoño | Tavira, Mértola, Vila Nova de Milfontes, Aljezur y Arrifana, Sagres, Lagos, Benagil y Marinha, Silves, Olhão y Faro |
+| [Alentejo, Lisboa y Sintra](https://alquiler-autocaravana.com/rutas/alentejo-lisboa-sintra.html) | 6–10 | 1398–1778 | primavera y otoño | Évora, Lisboa, Óbidos, Nazaré, Tomar, Sintra, Belém, Setúbal y Arrábida, Mértola |
+| [Oporto, Duero y centro de Portugal](https://alquiler-autocaravana.com/rutas/oporto-duero.html) | 7–10 | 1859–2150 | verano y otoño | Évora, Serra da Estrela, Coímbra, Valle del Duero, Braga y Guimarães, Oporto, Vila Nova de Gaia, Aveiro, Mérida |
+| [Asturias y Picos de Europa](https://alquiler-autocaravana.com/rutas/asturias-picos-de-europa.html) | 8–10 | 2325–2397 | verano | Cáceres, León, Oviedo, Cudillero y cabo Vidio, Gijón, Cangas de Onís y Covadonga, Llanes y Ribadesella, Salamanca, Mérida |
+| [Cantabria](https://alquiler-autocaravana.com/rutas/cantabria-picos-de-europa.html) | 8–10 | 2122–2189 | verano | Toledo, Burgos, Santoña y Laredo, Santander, Santillana y Altamira, Comillas y San Vicente, Potes y Fuente Dé, Salamanca, Cáceres |
+| [Galicia: Rías Baixas y Costa da Morte](https://alquiler-autocaravana.com/rutas/galicia-rias-baixas-costa-da-morte.html) | 9–10 | 2503–2654 | verano | Cáceres, Zamora, Ribeira Sacra, Santiago de Compostela, Fisterra y Costa da Morte, Combarro y O Grove, Vigo y las Cíes, Salamanca, Mérida |
+| [Galicia norte: Catedrales, Rías Altas y Lugo](https://alquiler-autocaravana.com/rutas/galicia-playa-de-las-catedrales-rias-altas.html) | 9–10 | 2550–2541 | verano | Mérida, Salamanca, Lugo, A Coruña, Cedeira y San Andrés de Teixido, Viveiro y Estaca de Bares, Playa de las Catedrales, León, Cáceres |
+| [País Vasco y costa cantábrica](https://alquiler-autocaravana.com/rutas/pais-vasco-costa.html) | 8–10 | 2104–2160 | verano | Aranjuez, Burgos, Vitoria-Gasteiz, Oñati y Arantzazu, San Sebastián, Zumaia y Getaria, Gaztelugatxe y Bermeo, Bilbao, Toledo |
+| [Navarra, La Rioja y Bardenas](https://alquiler-autocaravana.com/rutas/navarra-la-rioja-bardenas.html) | 8–10 | 1979–2156 | otoño | Toledo, Soria, Bardenas Reales, Olite, Selva de Irati, Pamplona, Logroño y Laguardia, San Millán y Ezcaray, Aranjuez |
+| [Pirineo aragonés](https://alquiler-autocaravana.com/rutas/pirineo-aragones-ordesa.html) | 9–10 | 2363–2457 | verano y otoño | Cuenca, Zaragoza, Jaca y Canfranc, Torla y Ordesa, Aínsa, Benasque, Alquézar, Teruel, Almagro |
 
 ## Vídeos
 
@@ -80,6 +110,8 @@ Vídeos cortos de la autocaravana y de destinos de la Costa del Sol y Andalucía
 
 ## Páginas
 
+- [Alquiler de autocaravana en Fuengirola y Mijas Costa: distancias, recogida, entrega y precios](https://alquiler-autocaravana.com/alquiler-autocaravana-fuengirola-mijas.html)
+- [Autocaravana, caravana o camper: diferencias, carnet, precios y dónde dormir](https://alquiler-autocaravana.com/autocaravana-caravana-o-camper.html)
 - [Rutas en autocaravana desde Málaga](https://alquiler-autocaravana.com/rutas.html)
 - [Postales y opiniones de viajeros](https://alquiler-autocaravana.com/viajeros.html)
 - [Inicio, disponibilidad y reserva](https://alquiler-autocaravana.com/#reservar)

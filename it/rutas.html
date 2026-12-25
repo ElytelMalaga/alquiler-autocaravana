@@ -31,7 +31,7 @@
   <link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
-  <link rel="stylesheet" href="../assets/css/styles.css">
+  <link rel="stylesheet" href="../assets/css/styles.css?v=14">
 
   <script type="application/ld+json">
   {
@@ -115,15 +115,27 @@
     <nav class="site-nav" id="nav">
       <a href="index.html#autocaravana">Il camper</a>
       <a href="../como-funciona.html">Come funziona</a>
-      <a href="index.html#reservar">Disponibilità</a>
       <a href="index.html#precios">Prezzi</a>
       <a href="rutas.html" aria-current="page">Itinerari</a>
-      <a href="viajeros.html">Viaggiatori</a>
-      <a href="index.html#preguntas">Domande</a>
+      <div class="nav-mas">
+        <button type="button" class="nav-mas-b" aria-expanded="false" aria-controls="nav-mas">Altro</button>
+        <div class="nav-mas-l" id="nav-mas">
+          <a href="viajeros.html">Viaggiatori</a>
+          <a href="index.html#preguntas">Domande</a>
+        </div>
+      </div>
       <a class="btn btn-accent nav-cta" href="index.html#reservar">Vedi date libere</a>
     </nav>
     <div class="header-actions">
       <details class="lang-switch"><summary aria-label="Idioma / Language"><svg class="ico"><use href="#i-globe"/></svg> IT</summary><ul><li><a href="../rutas.html" hreflang="es" lang="es">Español</a></li><li><a href="../en/rutas.html" hreflang="en" lang="en">English</a></li><li><a href="../de/rutas.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../fr/rutas.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../nl/rutas.html" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="../it/rutas.html" hreflang="it" lang="it" aria-current="true">Italiano</a></li><li><a href="../sv/rutas.html" hreflang="sv" lang="sv">Svenska</a></li><li><a href="../ru/rutas.html" hreflang="ru" lang="ru">Русский</a></li></ul></details>
+      
+      
+      
+      
+      
+      
+      
+      
       
       
       
@@ -932,7 +944,7 @@
 
 <script src="../assets/js/config.js"></script>
 <script src="../assets/js/i18n.js"></script>
-<script src="../assets/js/main.js"></script>
+<script src="../assets/js/main.js?v=6"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="../assets/js/rutas.js"></script>
 </body>
