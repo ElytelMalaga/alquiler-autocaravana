@@ -184,18 +184,34 @@
 [data-cielo*="s"] .fi-sol, [data-cielo*="l"] .fi-luna { display: block; }
 .fi-esc { position: absolute; left: 0; bottom: 0; width: 100%; aspect-ratio: 1440 / 460; }
 .fi-esc i, .falda i { position: absolute; inset: 0; background: 0 0 / 100% 100% no-repeat; }
-[data-cielo*="d"] .fi-esc .d { background-image: url(../img/fiestas-dia.svg); }
-[data-cielo*="n"] .fi-esc .n { background-image: url(../img/fiestas.svg); opacity: var(--n); }
-.fi-esc .o { background: linear-gradient(transparent 30%, #ff8a3d 72%, transparent 96%); mix-blend-mode: soft-light; opacity: calc(var(--g, 0) * .75); }
+[data-cielo*="d"] .fi-esc > .d { background-image: url(../img/pueblo.webp); }
+[data-cielo*="n"] .fi-esc > .n { background-image: url(../img/pueblo-noche.webp); opacity: var(--n); }
+.fi-esc > .o { background: linear-gradient(transparent 30%, #ff8a3d 72%, transparent 96%); mix-blend-mode: soft-light; opacity: calc(var(--g, 0) * .75); }
 /* La ladera baja desde el pueblo y se funde con la portada: una sola estampa */
-.falda { display: none; position: absolute; left: 0; top: 0; width: 100%; aspect-ratio: 1440 / 300; pointer-events: none; }
+.falda { display: none; position: absolute; left: 0; top: 0; width: 100%; aspect-ratio: 1440 / 360; pointer-events: none; }
+/* capas vivas: autocaravana que llega, hierba, nubes, luces, barcos y sombra de las nubes en la ladera */
+.fi-esc .fi-vida { background-image: url(../img/pueblo-vida.svg); filter: brightness(calc(1 - var(--n, 0) * .55)); opacity: calc(1 - var(--n, 0) * .35); } .fi-esc .fi-luces { background-image: url(../img/pueblo-luces.svg); opacity: calc(.75 + var(--n, 0) * .25); }
+.fi-van { position: absolute; left: 67.78%; top: 62.4%; width: 36.11%; aspect-ratio: 520 / 164; animation: fi-llega 4.6s cubic-bezier(.12, .62, .25, 1) both; }
+.fi-van .d { background-image: url(../img/kronos-dia.svg); } .fi-van .n { opacity: var(--n); filter: brightness(.88); }
+[data-cielo*="n"] .fi-van .n { background-image: url(../img/kronos-noche.svg); }
+@keyframes fi-llega { from { transform: translateX(-215%); } }
+.fi-esc .fi-brisa { inset: auto 0 .4%; height: 9.13%; -webkit-mask-image: linear-gradient(#000 62%, transparent); mask-image: linear-gradient(#000 62%, transparent); background-image: url(../img/brisa-1.webp); transform-origin: 50% 100%; animation: fi-mece 4.2s ease-in-out infinite alternate; filter: brightness(calc(1 - var(--n, 0) * .66)) saturate(calc(1 - var(--n, 0) * .3)); }
+.fi-esc .fi-brisa.b { background-image: url(../img/brisa-2.webp); animation-duration: 3.1s; animation-delay: -1.4s; }
+@keyframes fi-mece { from { transform: skewX(-7deg); } to { transform: skewX(9deg); } }
+.fi-nube { position: absolute; background: 0 0 / 100% 100% no-repeat; opacity: calc(.82 - var(--n, 0) * .55); filter: brightness(calc(1 - var(--n, 0) * .55)); animation: fi-pasa 150s linear infinite alternate; }
+.fi-nube.a { left: 46%; top: 20%; width: max(230px, 19vw); aspect-ratio: 420 / 130; background-image: url(../img/nube-1.webp); }
+.fi-nube.b { left: 78%; top: 11%; width: max(150px, 12vw); aspect-ratio: 300 / 96; background-image: url(../img/nube-2.webp); animation-duration: 110s; animation-direction: alternate-reverse; }
+@keyframes fi-pasa { from { transform: translateX(-3vw); } to { transform: translateX(16vw); } }
+.falda { overflow: hidden; } .falda .s { inset: 0 auto 38% -45%; width: 45%; background: radial-gradient(closest-side, rgba(6, 38, 52, .34), rgba(6, 38, 52, .2) 55%, transparent); animation: fi-sombra 70s linear infinite; opacity: calc(1 - var(--n, 0)); }
+@keyframes fi-sombra { to { transform: translateX(330%); } }
+.hero2-vida { z-index: 1; filter: brightness(calc(1 - var(--n, 0) * .55)); opacity: calc(1 - var(--n, 0) * .35); }
 .fiestas:not([hidden]) ~ .hero2 .falda { display: block; }
-[data-cielo*="d"] .falda .d { background-image: url(../img/falda.svg); }
-[data-cielo*="n"] .falda .n { background-image: url(../img/falda-noche.svg); opacity: var(--n); }
-.fiestas:not([hidden]) ~ .hero2 { margin-top: -1px; padding-top: clamp(96px, 10.5vw, 170px); }
+[data-cielo*="d"] .falda .d { background-image: url(../img/ladera.webp); }
+[data-cielo*="n"] .falda .n { background-image: url(../img/ladera-noche.webp); opacity: var(--n); }
+.fiestas:not([hidden]) ~ .hero2 { margin-top: -1px; padding-top: clamp(96px, 13.6vw, 230px); }
 .fiestas:not([hidden]) ~ .hero2 .hero2-sol { display: none; }
 .fiestas:not([hidden]) ~ .hero2::before { content: ""; position: absolute; inset: 0; z-index: 1; background: 100% 100% / cover no-repeat; opacity: var(--n); pointer-events: none; }
-[data-cielo*="n"] .fiestas:not([hidden]) ~ .hero2::before { background-image: url(../img/portada-noche.svg); }
+[data-cielo*="n"] .fiestas:not([hidden]) ~ .hero2::before { background-image: url(../img/costa-noche.webp); }
 .fiestas:not([hidden]) ~ .hero2::after { content: ""; position: absolute; inset: 40% 0 0; z-index: 1; background: linear-gradient(transparent, rgba(255, 138, 61, .5) 40%, rgba(255, 138, 61, .2)); mix-blend-mode: soft-light; opacity: var(--g, 0); pointer-events: none; }
 .hero2 .falda { z-index: 1; } .hero2 .hero2-grid { z-index: 2; }
 .fi-luz { z-index: 2; position: absolute; left: 0; top: 0; width: 100%; height: 100px; }
@@ -236,3 +252,6 @@
 @media (max-width: 760px) { .est { display: grid; grid-template-columns: 1fr 1fr; width: 100%; } .est button, .rh-f .est span { justify-content: center; } .ru-mando .est { grid-template-columns: repeat(4, 1fr); } .ru-mando .est button { padding: 0 4px; font-size: .84rem; } .ru-mando .est .ico { display: none; } }
 @media print { .ru-ests { display: none; } }
 @media (max-width: 760px) { .fiestas:not([hidden]) ~ .hero2 { padding-top: 118px; } .fiestas:not([hidden]) ~ .hero2::before { inset: auto 0 0; min-height: 420px; aspect-ratio: 16 / 10; } }
+
+@media (prefers-reduced-motion: reduce) { .fi-van, .fi-brisa, .fi-nube, .falda .s { animation: none; } .falda .s { display: none; } }
+@media (max-width: 1000px) { .fi-nube.a { left: 56%; top: auto; bottom: 330px; } .fi-nube.b { left: 8%; top: auto; bottom: 372px; } }
