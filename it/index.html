@@ -128,7 +128,7 @@
   </script>
   <link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/styles.css?v=15">
+  <link rel="stylesheet" href="../assets/css/styles.css?v=16">
   <link rel="stylesheet" href="../assets/css/rutas.css?v=10">
 </head>
 <body>
@@ -176,7 +176,7 @@
 
 <a class="skip" href="#contenido">Vai al contenuto</a>
 
-<header class="site-header">
+<!--P27--><a class="p27-barra" data-promo href="#oferta-2027"><strong>10% di sconto nel 2027</strong> <span>sulle prenotazioni di 5 giorni o più</span> <u>Vedi l’offerta</u><small>Solo per i clienti che hanno già viaggiato con Ruta 340</small></a><!--/P27--><header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="index.html" aria-label="Autocaravanas Ruta 340, home">
       <img src="../assets/img/logo-160.png" alt="Logo Ruta N-340" width="40" height="44">
@@ -292,7 +292,7 @@ pon();setInterval(pon,6e4);document.addEventListener('visibilitychange',function
       </div>
 
       <aside class="book-box" id="book-box" aria-label="Verifica disponibilità">
-        <p class="book-price"><strong>da <span data-cfg="precioOferta-baja">110</span> €</strong> / giorno</p>
+        <!--P27--><div class="p27-bono" data-promo><p class="p27-chapa">−10% nel 2027</p><small>Solo per i clienti che hanno già viaggiato con Ruta 340</small></div><!--/P27--><p class="book-price"><strong>da <span data-cfg="precioOferta-baja">110</span> €</strong> / giorno</p>
         <p class="book-note">Per soggiorni di <span data-cfg="diasOferta-baja">7</span> giorni o più in bassa stagione. Minimo <span data-cfg="min-baja">3</span> giorni.</p>
         <form class="search" id="hero-search" novalidate>
           <label><span>Ritiro</span><input type="date" name="desde" required></label>
@@ -481,7 +481,12 @@ pon();setInterval(pon,6e4);document.addEventListener('visibilitychange',function
   </section>
 
   <!-- DISPONIBILIDAD -->
-  <section class="section sand dashed booking" id="reservar">
+  <!--P27--><section class="p27" id="oferta-2027" data-promo aria-labelledby="p27-t">
+    <div class="p27-esc p27-dia" aria-hidden="true"><img src="/assets/img/oferta-2027.webp" width="2400" height="1200" alt="" loading="lazy"><img class="p27-van" src="/assets/img/kronos-pie.svg" width="520" height="164" alt="" loading="lazy"></div>
+    <div class="p27-esc p27-noche" aria-hidden="true"><img src="/assets/img/oferta-navidad.webp" width="2400" height="1300" alt="" loading="lazy"><img class="p27-van" src="/assets/img/kronos-noche.svg" width="520" height="164" alt="" loading="lazy"></div>
+    <div class="wrap"><div class="p27-tx"><p class="p27-k p27-dia">Festeggiamo il nuovo sito</p><p class="p27-k p27-noche">Buone feste: il nuovo sito è online!</p><h2 id="p27-t">Tutto il 2027 con il 10% di sconto</h2><p>Sulle prenotazioni di 5 giorni o più. Scegli le date, indica che hai già viaggiato con noi e vedrai il tuo prezzo.</p><a class="btn btn-accent btn-lg" href="#reservar">Scegli le date</a><small><b>Solo per i clienti che hanno già viaggiato con Ruta 340.</b> Per prenotazioni di 5 giorni o più, contando il giorno di ritiro e quello di riconsegna, con ritiro dal 1º gennaio al 31 dicembre 2027. Secondo disponibilità.</small></div></div>
+  </section>
+  <!--/P27--><section class="section sand dashed booking" id="reservar">
     <div class="wrap">
       <div class="section-head">
         <h2>Disponibilità e prezzo</h2>
@@ -547,25 +552,25 @@ pon();setInterval(pon,6e4);document.addEventListener('visibilitychange',function
         <p>Prezzo al giorno con IVA, kasko e attrezzatura inclusi, e chilometri illimitati da 4 giorni. Più giorni, prezzo migliore.</p>
       </div>
       <table class="price-table">
-        <thead><tr><th scope="col">Stagione</th><th scope="col">Prezzo</th><th scope="col">Minimo</th><th scope="col">Soggiorni lunghi</th></tr></thead>
+        <thead><tr><th scope="col">Stagione</th><th scope="col">Prezzo</th><th scope="col">Minimo</th><th scope="col">Soggiorni lunghi</th><!--P27--><th scope="col" data-promo>Con il 10% nel 2027</th><!--/P27--></tr></thead>
         <tbody>
           <tr>
             <th scope="row"><i class="swatch" style="background:var(--s-baja)"></i>Bassa<small>Da gennaio a maggio e da ottobre a dicembre</small></th>
             <td class="price"><span data-cfg="precio-baja">120</span> €<small> /giorno</small></td>
             <td data-l="Mínimo"><span data-cfg="min-baja">3</span> giorni</td>
-            <td data-l="Estancias largas"><span data-cfg="precioOferta-baja">110</span> €/giorno da <span data-cfg="diasOferta-baja">7</span> giorni</td>
+            <td data-l="Estancias largas"><span data-cfg="precioOferta-baja">110</span> €/giorno da <span data-cfg="diasOferta-baja">7</span> giorni</td><!--P27--><td class="p27-td" data-promo data-l="Con il 10% nel 2027"><span><b>108</b> €/giorno da 5 giorni</span> <span><b>99</b> €/giorno da 7 giorni</span><small>Chi è già cliente</small></td><!--/P27-->
           </tr>
           <tr>
             <th scope="row"><i class="swatch" style="background:var(--s-media)"></i>Media<small>Giugno, settembre, Settimana Santa, Semana Blanca e Gran Premio moto di Jerez</small><small class="note-cost">Date secondo il calendario di ogni anno</small></th>
             <td class="price"><span data-cfg="precio-media">140</span> €<small> /giorno</small></td>
             <td data-l="Mínimo"><span data-cfg="min-media">7</span> giorni</td>
-            <td data-l="Estancias largas"><span data-cfg="precioOferta-media">130</span> €/giorno da <span data-cfg="diasOferta-media">7</span> giorni</td>
+            <td data-l="Estancias largas"><span data-cfg="precioOferta-media">130</span> €/giorno da <span data-cfg="diasOferta-media">7</span> giorni</td><!--P27--><td class="p27-td" data-promo data-l="Con il 10% nel 2027"><span><b>117</b> €/giorno da 7 giorni</span><small>Chi è già cliente</small></td><!--/P27-->
           </tr>
           <tr>
             <th scope="row"><i class="swatch" style="background:var(--s-alta)"></i>Alta<small>Luglio e agosto</small></th>
             <td class="price"><span data-cfg="precio-alta">160</span> €<small> /giorno</small></td>
             <td data-l="Mínimo"><span data-cfg="min-alta">7</span> giorni</td>
-            <td data-l="Estancias largas"><span data-cfg="precioOferta-alta">150</span> €/giorno da <span data-cfg="diasOferta-alta">15</span> giorni</td>
+            <td data-l="Estancias largas"><span data-cfg="precioOferta-alta">150</span> €/giorno da <span data-cfg="diasOferta-alta">15</span> giorni</td><!--P27--><td class="p27-td" data-promo data-l="Con il 10% nel 2027"><span><b>144</b> €/giorno da 7 giorni</span> <span><b>135</b> €/giorno da 15 giorni</span><small>Chi è già cliente</small></td><!--/P27-->
           </tr>
         </tbody>
       </table>
@@ -920,7 +925,7 @@ pon();setInterval(pon,6e4);document.addEventListener('visibilitychange',function
         <details>
           <summary><span class="acc-ico" aria-hidden="true"><svg class="ico"><use href="#i-euro"/></svg></span>Quanto costa noleggiare un camper a Málaga?</summary>
           <p>Con Ruta 340 costa 120 €/giorno in bassa stagione, 140 €/giorno in media stagione (giugno, settembre, Settimana Santa, Semana Blanca e Gran Premio moto di Jerez, secondo il calendario di ogni anno) e 160 €/giorno in alta stagione (luglio e agosto), IVA inclusa. Prenotando 7 giorni o più in bassa o media stagione, il prezzo scende a 110 e 130 €/giorno; in alta, a 150 €/giorno da 15 giorni. Sono inclusi i chilometri illimitati da 4 giorni e l’assicurazione kasko.</p>
-        </details>
+        </details><!--P27--><details data-promo><summary><span class="acc-ico" aria-hidden="true"><svg class="ico"><use href="#i-euro"/></svg></span>C’è uno sconto nel 2027?</summary><p>Sì. Per festeggiare il nuovo sito, i clienti che hanno già viaggiato con Ruta 340 hanno il 10% di sconto sulle prenotazioni di 5 giorni o più con ritiro tra il 1º gennaio e il 31 dicembre 2027. Si applica anche al prezzo per i soggiorni lunghi: in bassa stagione, 7 giorni o più scendono a 99 €/giorno. Quando prenoti, indica che hai già viaggiato con noi e vedrai il prezzo scontato.</p></details><!--/P27-->
         <details>
           <summary><span class="acc-ico" aria-hidden="true"><svg class="ico"><use href="#i-road"/></svg></span>Noleggiate roulotte a Málaga?</summary>
           <p>Noleggiamo un camper, che ha il proprio motore, non una roulotte da agganciare all’auto. Si ritira a Mijas Costa (Málaga) e si guida con la patente B.</p>
@@ -977,124 +982,132 @@ pon();setInterval(pon,6e4);document.addEventListener('visibilitychange',function
     </div>
   </section>
   <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
   {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Quanto costa noleggiare un camper a Málaga?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Con Ruta 340 costa 120 €/giorno in bassa stagione, 140 €/giorno in media stagione (giugno, settembre, Settimana Santa, Semana Blanca e Gran Premio moto di Jerez, secondo il calendario di ogni anno) e 160 €/giorno in alta stagione (luglio e agosto), IVA inclusa. Prenotando 7 giorni o più in bassa o media stagione, il prezzo scende a 110 e 130 €/giorno; in alta, a 150 €/giorno da 15 giorni. Sono inclusi i chilometri illimitati da 4 giorni e l’assicurazione kasko."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Noleggiate roulotte a Málaga?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Noleggiamo un camper, che ha il proprio motore, non una roulotte da agganciare all’auto. Si ritira a Mijas Costa (Málaga) e si guida con la patente B."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Qual è la durata minima del noleggio?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "3 giorni in bassa stagione e 7 giorni in media e alta stagione. Se il viaggio copre più stagioni, vale il minimo più alto."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "C’è un limite di chilometri?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "No, se noleggi per più di 3 giorni: i chilometri sono illimitati. Nei noleggi di 3 giorni sono inclusi 800 km e ogni chilometro in più costa 0,28 €."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Posso guidare il camper con la patente dell’auto?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Sì. Il Roller Team Kronos 284 TL pesa 3.500 kg, quindi basta la patente B. Il conducente deve avere almeno 25 anni e la patente da più di 2 anni. Se non risiedi nell’Unione europea, serve anche la patente internazionale."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Dove si ritira e si riconsegna il camper?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "A Mijas Costa (Málaga), a circa 25 minuti dall’aeroporto di Málaga. Puoi lasciare l’auto gratis nel nostro parcheggio mentre viaggi. Lo portiamo anche a casa, in hotel o in aeroporto entro 40 km (Fuengirola, Benalmádena, Torremolinos, Málaga, Marbella…), con un costo aggiuntivo che ti indichiamo alla prenotazione."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Quante persone possono viaggiare e dormire?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "È omologato per 5 persone. Ha due letti singoli dietro e un letto basculante sopra la dinette."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Quanto è la cauzione?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "900 €, lasciati con carta di credito al ritiro e restituiti dopo il controllo al rientro. Se c’è un danno da valutare, il termine massimo è di 30 giorni. Per confermare la prenotazione si paga il 30 % del noleggio e il resto il giorno del ritiro."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Sono ammessi animali?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "No. Ci dispiace, ma nel camper non si accettano animali."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Posso andare in Portogallo o in altri paesi?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Sì. Puoi andare in Portogallo e in buona parte d’Europa (Francia, Italia, Germania, Regno Unito e altri). Avvisaci una settimana prima per estendere l’assicurazione. Includiamo una carta stradale di Spagna e Portogallo."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Non ho mai viaggiato in camper, è difficile?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "No. Prima di partire ti spieghiamo con calma come funziona tutto (acqua, gas, elettricità, scarico dei serbatoi) e ti diamo un manuale. Durante il noleggio hai assistenza stradale 24 ore e il nostro telefono."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "E se devo cancellare?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Se cancelli con 30 giorni o più di anticipo si addebita il 50 % del noleggio; tra 29 e 16 giorni, l’80 %; con 15 giorni o meno si perde il 100 % dell’acconto."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "E se il camper non è libero nelle mie date?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Scrivici comunque. Collaboriamo con altre piccole aziende di noleggio della zona e, se non siamo disponibili, ti mettiamo in contatto con una di fiducia."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Quali itinerari in camper si possono fare da Málaga?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Le preferite dei nostri clienti sono la Costa de la Luz di Cadice, Huelva e Doñana, l’Algarve portoghese e Cabo de Gata ad Almería. Anche i villaggi bianchi e Ronda, Granada con l’Alpujarra, la Sierra de Cazorla, Cordova e Siviglia, la costa di Murcia, l’Estremadura, l’Alentejo e Lisbona, o brevi gite di 3 giorni nella Sierra de las Nieves e ad Antequera. Gli itinerari giorno per giorno, con mappa e campeggi: https://alquiler-autocaravana.com/it/rutas.html"
-        }
-      }
-    ]
+   "@type": "Question",
+   "name": "Quanto costa noleggiare un camper a Málaga?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Con Ruta 340 costa 120 €/giorno in bassa stagione, 140 €/giorno in media stagione (giugno, settembre, Settimana Santa, Semana Blanca e Gran Premio moto di Jerez, secondo il calendario di ogni anno) e 160 €/giorno in alta stagione (luglio e agosto), IVA inclusa. Prenotando 7 giorni o più in bassa o media stagione, il prezzo scende a 110 e 130 €/giorno; in alta, a 150 €/giorno da 15 giorni. Sono inclusi i chilometri illimitati da 4 giorni e l’assicurazione kasko."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "C’è uno sconto nel 2027?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sì. Per festeggiare il nuovo sito, i clienti che hanno già viaggiato con Ruta 340 hanno il 10% di sconto sulle prenotazioni di 5 giorni o più con ritiro tra il 1º gennaio e il 31 dicembre 2027. Si applica anche al prezzo per i soggiorni lunghi: in bassa stagione, 7 giorni o più scendono a 99 €/giorno. Quando prenoti, indica che hai già viaggiato con noi e vedrai il prezzo scontato."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Noleggiate roulotte a Málaga?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Noleggiamo un camper, che ha il proprio motore, non una roulotte da agganciare all’auto. Si ritira a Mijas Costa (Málaga) e si guida con la patente B."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Qual è la durata minima del noleggio?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "3 giorni in bassa stagione e 7 giorni in media e alta stagione. Se il viaggio copre più stagioni, vale il minimo più alto."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "C’è un limite di chilometri?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No, se noleggi per più di 3 giorni: i chilometri sono illimitati. Nei noleggi di 3 giorni sono inclusi 800 km e ogni chilometro in più costa 0,28 €."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Posso guidare il camper con la patente dell’auto?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sì. Il Roller Team Kronos 284 TL pesa 3.500 kg, quindi basta la patente B. Il conducente deve avere almeno 25 anni e la patente da più di 2 anni. Se non risiedi nell’Unione europea, serve anche la patente internazionale."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Dove si ritira e si riconsegna il camper?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A Mijas Costa (Málaga), a circa 25 minuti dall’aeroporto di Málaga. Puoi lasciare l’auto gratis nel nostro parcheggio mentre viaggi. Lo portiamo anche a casa, in hotel o in aeroporto entro 40 km (Fuengirola, Benalmádena, Torremolinos, Málaga, Marbella…), con un costo aggiuntivo che ti indichiamo alla prenotazione."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Quante persone possono viaggiare e dormire?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "È omologato per 5 persone. Ha due letti singoli dietro e un letto basculante sopra la dinette."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Quanto è la cauzione?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "900 €, lasciati con carta di credito al ritiro e restituiti dopo il controllo al rientro. Se c’è un danno da valutare, il termine massimo è di 30 giorni. Per confermare la prenotazione si paga il 30 % del noleggio e il resto il giorno del ritiro."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Sono ammessi animali?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Ci dispiace, ma nel camper non si accettano animali."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Posso andare in Portogallo o in altri paesi?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sì. Puoi andare in Portogallo e in buona parte d’Europa (Francia, Italia, Germania, Regno Unito e altri). Avvisaci una settimana prima per estendere l’assicurazione. Includiamo una carta stradale di Spagna e Portogallo."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Non ho mai viaggiato in camper, è difficile?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Prima di partire ti spieghiamo con calma come funziona tutto (acqua, gas, elettricità, scarico dei serbatoi) e ti diamo un manuale. Durante il noleggio hai assistenza stradale 24 ore e il nostro telefono."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "E se devo cancellare?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Se cancelli con 30 giorni o più di anticipo si addebita il 50 % del noleggio; tra 29 e 16 giorni, l’80 %; con 15 giorni o meno si perde il 100 % dell’acconto."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "E se il camper non è libero nelle mie date?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Scrivici comunque. Collaboriamo con altre piccole aziende di noleggio della zona e, se non siamo disponibili, ti mettiamo in contatto con una di fiducia."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Quali itinerari in camper si possono fare da Málaga?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Le preferite dei nostri clienti sono la Costa de la Luz di Cadice, Huelva e Doñana, l’Algarve portoghese e Cabo de Gata ad Almería. Anche i villaggi bianchi e Ronda, Granada con l’Alpujarra, la Sierra de Cazorla, Cordova e Siviglia, la costa di Murcia, l’Estremadura, l’Alentejo e Lisbona, o brevi gite di 3 giorni nella Sierra de las Nieves e ad Antequera. Gli itinerari giorno per giorno, con mappa e campeggi: https://alquiler-autocaravana.com/it/rutas.html"
+   }
   }
+ ]
+}
   </script>
 
   <!-- CONTACTO Y DATOS CLAVE -->
@@ -1191,10 +1204,10 @@ pon();setInterval(pon,6e4);document.addEventListener('visibilitychange',function
   <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5Zm0 17.2a7.7 7.7 0 0 1-4-1.1l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 1 1 12 19.7Zm4.3-5.8c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.3 6.3 0 0 1-3.1-2.7c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3Z"/></svg>
   <span class="wa-label">Parliamo?</span>
 </a>
-<script src="../assets/js/config.js"></script>
-<script src="../assets/js/i18n.js"></script>
+<script src="../assets/js/config.js?v=2"></script>
+<script src="../assets/js/i18n.js?v=2"></script>
 <script src="../assets/js/viajeros.js"></script>
-<script src="../assets/js/main.js?v=9"></script>
+<script src="../assets/js/main.js?v=10"></script>
 <script src="../assets/js/visita3d.js?v=23" defer></script>
 </body>
 </html>

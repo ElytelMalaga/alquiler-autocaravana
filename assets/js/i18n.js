@@ -6,6 +6,7 @@
 window.I18N = {
   es: {
     locale: 'es-ES',
+    promo: { before: 'Precio sin descuento', line: p => `Descuento 2027 (${p} %)`, more: (n, p) => `Si ya has viajado con nosotros, con ${n === 1 ? '1 día más' : `${n} días más`} te llevas el <strong>${p} % de descuento</strong> en todo el viaje.`, msg: p => `${p} % de descuento de 2027 aplicado: ya he viajado con Ruta 340`, check: p => `Ya he viajado con Ruta 340 <small>(${p} % de descuento en 2027, exclusivo para clientes que repiten)</small>` },
     months: ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'],
     dows: ['L', 'M', 'X', 'J', 'V', 'S', 'D'],
     season: { baja: 'Temporada baja', media: 'Temporada media', alta: 'Temporada alta' },
@@ -33,6 +34,7 @@ window.I18N = {
   },
   en: {
     locale: 'en-GB',
+    promo: { before: 'Price before discount', line: p => `2027 discount (${p}%)`, more: (n, p) => `If you have already travelled with us, add ${n === 1 ? '1 more day' : `${n} more days`} and get <strong>${p}% off</strong> the whole trip.`, msg: p => `${p}% 2027 discount applied: I have already travelled with Ruta 340`, check: p => `I have already travelled with Ruta 340 <small>(${p}% off in 2027, only for returning customers)</small>` },
     months: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
     dows: ['M', 'T', 'W', 'T', 'F', 'S', 'S'],
     season: { baja: 'Low season', media: 'Mid season', alta: 'High season' },
@@ -60,6 +62,7 @@ window.I18N = {
   },
   de: {
     locale: 'de-DE',
+    promo: { before: 'Preis ohne Rabatt', line: p => `Rabatt 2027 (${p} %)`, more: (n, p) => `Wenn du schon mit uns gereist bist: Mit ${n === 1 ? '1 Tag' : `${n} Tagen`} mehr bekommst du <strong>${p} % Rabatt</strong> auf die ganze Reise.`, msg: p => `${p} % Rabatt 2027 abgezogen: Ich bin schon mit Ruta 340 gereist`, check: p => `Ich bin schon mit Ruta 340 gereist <small>(${p} % Rabatt in 2027, nur für wiederkehrende Kunden)</small>` },
     months: ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'],
     dows: ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'],
     season: { baja: 'Nebensaison', media: 'Zwischensaison', alta: 'Hauptsaison' },
@@ -87,6 +90,7 @@ window.I18N = {
   },
   fr: {
     locale: 'fr-FR',
+    promo: { before: 'Prix sans réduction', line: p => `Réduction 2027 (${p} %)`, more: (n, p) => `Si tu as déjà voyagé avec nous : avec ${n === 1 ? '1 jour' : `${n} jours`} de plus, tu as <strong>${p} % de réduction</strong> sur tout le voyage.`, msg: p => `réduction 2027 de ${p} % appliquée : j’ai déjà voyagé avec Ruta 340`, check: p => `J’ai déjà voyagé avec Ruta 340 <small>(${p} % de réduction en 2027, réservé aux clients qui reviennent)</small>` },
     months: ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'],
     dows: ['L', 'M', 'M', 'J', 'V', 'S', 'D'],
     season: { baja: 'Basse saison', media: 'Moyenne saison', alta: 'Haute saison' },
@@ -114,6 +118,7 @@ window.I18N = {
   },
   nl: {
     locale: 'nl-NL',
+    promo: { before: 'Prijs zonder korting', line: p => `Korting 2027 (${p}%)`, more: (n, p) => `Heb je al met ons gereisd? Met ${n === 1 ? '1 dag' : `${n} dagen`} extra krijg je <strong>${p}% korting</strong> op de hele reis.`, msg: p => `${p}% korting 2027 verrekend: ik heb al met Ruta 340 gereisd`, check: p => `Ik heb al met Ruta 340 gereisd <small>(${p}% korting in 2027, alleen voor terugkerende klanten)</small>` },
     months: ['januari', 'februari', 'maart', 'april', 'mei', 'juni', 'juli', 'augustus', 'september', 'oktober', 'november', 'december'],
     dows: ['M', 'D', 'W', 'D', 'V', 'Z', 'Z'],
     season: { baja: 'Laagseizoen', media: 'Middenseizoen', alta: 'Hoogseizoen' },
@@ -141,6 +146,7 @@ window.I18N = {
   },
   it: {
     locale: 'it-IT',
+    promo: { before: 'Prezzo senza sconto', line: p => `Sconto 2027 (${p}%)`, more: (n, p) => `Se hai già viaggiato con noi, con ${n === 1 ? '1 giorno' : `${n} giorni`} in più hai il <strong>${p}% di sconto</strong> su tutto il viaggio.`, msg: p => `sconto 2027 del ${p}% applicato: ho già viaggiato con Ruta 340`, check: p => `Ho già viaggiato con Ruta 340 <small>(${p}% di sconto nel 2027, solo per chi è già cliente)</small>` },
     months: ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'],
     dows: ['L', 'M', 'M', 'G', 'V', 'S', 'D'],
     season: { baja: 'Bassa stagione', media: 'Media stagione', alta: 'Alta stagione' },
@@ -168,6 +174,7 @@ window.I18N = {
   },
   sv: {
     locale: 'sv-SE',
+    promo: { before: 'Pris utan rabatt', line: p => `Rabatt 2027 (${p} %)`, more: (n, p) => `Har du redan rest med oss? Med ${n === 1 ? '1 dag' : `${n} dagar`} till får du <strong>${p} % rabatt</strong> på hela resan.`, msg: p => `${p} % rabatt 2027 avdragen: jag har redan rest med Ruta 340`, check: p => `Jag har redan rest med Ruta 340 <small>(${p} % rabatt under 2027, endast för återkommande kunder)</small>` },
     months: ['januari', 'februari', 'mars', 'april', 'maj', 'juni', 'juli', 'augusti', 'september', 'oktober', 'november', 'december'],
     dows: ['M', 'T', 'O', 'T', 'F', 'L', 'S'],
     season: { baja: 'Lågsäsong', media: 'Mellansäsong', alta: 'Högsäsong' },
@@ -195,6 +202,7 @@ window.I18N = {
   },
   ru: {
     locale: 'ru-RU',
+    promo: { before: 'Цена без скидки', line: p => `Скидка 2027 (${p} %)`, more: (n, p) => `Если вы уже путешествовали с нами, добавьте ${n === 1 ? '1 день' : `${n} дня`} и получите <strong>скидку ${p} %</strong> на всю поездку.`, msg: p => `скидка 2027 года ${p} % учтена: я уже путешествовал(а) с Ruta 340`, check: p => `Я уже путешествовал(а) с Ruta 340 <small>(скидка ${p} % в 2027 году, только для тех, кто уже был нашим клиентом)</small>` },
     months: ['январь', 'февраль', 'март', 'апрель', 'май', 'июнь', 'июль', 'август', 'сентябрь', 'октябрь', 'ноябрь', 'декабрь'],
     dows: ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Вс'],
     season: { baja: 'Низкий сезон', media: 'Средний сезон', alta: 'Высокий сезон' },

@@ -128,7 +128,7 @@
   </script>
   <link rel="preload" href="assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/styles.css?v=15">
+  <link rel="stylesheet" href="assets/css/styles.css?v=16">
   <link rel="stylesheet" href="assets/css/rutas.css?v=10">
 </head>
 <body>
@@ -176,7 +176,7 @@
 
 <a class="skip" href="#contenido">Saltar al contenido</a>
 
-<header class="site-header">
+<!--P27--><a class="p27-barra" data-promo href="#oferta-2027"><strong>10 % de descuento en 2027</strong> <span>en reservas de 5 días o más</span> <u>Ver oferta</u><small>Exclusivo para clientes que ya han viajado con Ruta 340</small></a><!--/P27--><header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="index.html" aria-label="Autocaravanas Ruta 340, inicio">
       <img src="assets/img/logo-160.png" alt="Logo Ruta N-340" width="40" height="44">
@@ -290,7 +290,7 @@ pon();setInterval(pon,6e4);document.addEventListener('visibilitychange',function
       </div>
 
       <aside class="book-box" id="book-box" aria-label="Consulta de disponibilidad">
-        <p class="book-price"><strong>desde <span data-cfg="precioOferta-baja">110</span> €</strong> / día</p>
+        <!--P27--><div class="p27-bono" data-promo><p class="p27-chapa">−10 % en 2027</p><small>Exclusivo para clientes que ya han viajado con Ruta 340</small></div><!--/P27--><p class="book-price"><strong>desde <span data-cfg="precioOferta-baja">110</span> €</strong> / día</p>
         <p class="book-note">En estancias de <span data-cfg="diasOferta-baja">7</span> días o más en temporada baja. Mínimo <span data-cfg="min-baja">3</span> días.</p>
         <form class="search" id="hero-search" novalidate>
           <label><span>Recogida</span><input type="date" name="desde" required></label>
@@ -479,7 +479,12 @@ pon();setInterval(pon,6e4);document.addEventListener('visibilitychange',function
   </section>
 
   <!-- DISPONIBILIDAD -->
-  <section class="section sand dashed booking" id="reservar">
+  <!--P27--><section class="p27" id="oferta-2027" data-promo aria-labelledby="p27-t">
+    <div class="p27-esc p27-dia" aria-hidden="true"><img src="/assets/img/oferta-2027.webp" width="2400" height="1200" alt="" loading="lazy"><img class="p27-van" src="/assets/img/kronos-pie.svg" width="520" height="164" alt="" loading="lazy"></div>
+    <div class="p27-esc p27-noche" aria-hidden="true"><img src="/assets/img/oferta-navidad.webp" width="2400" height="1300" alt="" loading="lazy"><img class="p27-van" src="/assets/img/kronos-noche.svg" width="520" height="164" alt="" loading="lazy"></div>
+    <div class="wrap"><div class="p27-tx"><p class="p27-k p27-dia">Estrenamos web y lo celebramos</p><p class="p27-k p27-noche">Felices fiestas: ¡estrenamos web!</p><h2 id="p27-t">Todo 2027 con un 10 % de descuento</h2><p>En reservas de 5 días o más. Elige tus fechas, marca que ya has viajado con nosotros y verás tu precio.</p><a class="btn btn-accent btn-lg" href="#reservar">Elegir mis fechas</a><small><b>Exclusivo para clientes que ya han viajado con Ruta 340.</b> Para reservas de 5 días o más, contando el de recogida y el de devolución, con recogida del 1 de enero al 31 de diciembre de 2027. Según disponibilidad.</small></div></div>
+  </section>
+  <!--/P27--><section class="section sand dashed booking" id="reservar">
     <div class="wrap">
       <div class="section-head">
         <h2>Disponibilidad y precio</h2>
@@ -545,25 +550,25 @@ pon();setInterval(pon,6e4);document.addEventListener('visibilitychange',function
         <p>Precio por día con IVA, seguro a todo riesgo y equipamiento incluidos, y kilómetros ilimitados a partir de 4 días. Cuantos más días, mejor precio.</p>
       </div>
       <table class="price-table">
-        <thead><tr><th scope="col">Temporada</th><th scope="col">Precio</th><th scope="col">Mínimo</th><th scope="col">Estancias largas</th></tr></thead>
+        <thead><tr><th scope="col">Temporada</th><th scope="col">Precio</th><th scope="col">Mínimo</th><th scope="col">Estancias largas</th><!--P27--><th scope="col" data-promo>Con el 10 % en 2027</th><!--/P27--></tr></thead>
         <tbody>
           <tr>
             <th scope="row"><i class="swatch" style="background:var(--s-baja)"></i>Baja<small>Enero a mayo y octubre a diciembre</small></th>
             <td class="price"><span data-cfg="precio-baja">120</span> €<small> /día</small></td>
             <td data-l="Mínimo"><span data-cfg="min-baja">3</span> días</td>
-            <td data-l="Estancias largas"><span data-cfg="precioOferta-baja">110</span> €/día desde <span data-cfg="diasOferta-baja">7</span> días</td>
+            <td data-l="Estancias largas"><span data-cfg="precioOferta-baja">110</span> €/día desde <span data-cfg="diasOferta-baja">7</span> días</td><!--P27--><td class="p27-td" data-promo data-l="Con el 10 % en 2027"><span><b>108</b> €/día desde 5 días</span> <span><b>99</b> €/día desde 7 días</span><small>Clientes que repiten</small></td><!--/P27-->
           </tr>
           <tr>
             <th scope="row"><i class="swatch" style="background:var(--s-media)"></i>Media<small>Junio, septiembre, Semana Santa, Semana Blanca y Carreras de Jerez</small><small class="note-cost">Fechas según el calendario de cada año</small></th>
             <td class="price"><span data-cfg="precio-media">140</span> €<small> /día</small></td>
             <td data-l="Mínimo"><span data-cfg="min-media">7</span> días</td>
-            <td data-l="Estancias largas"><span data-cfg="precioOferta-media">130</span> €/día desde <span data-cfg="diasOferta-media">7</span> días</td>
+            <td data-l="Estancias largas"><span data-cfg="precioOferta-media">130</span> €/día desde <span data-cfg="diasOferta-media">7</span> días</td><!--P27--><td class="p27-td" data-promo data-l="Con el 10 % en 2027"><span><b>117</b> €/día desde 7 días</span><small>Clientes que repiten</small></td><!--/P27-->
           </tr>
           <tr>
             <th scope="row"><i class="swatch" style="background:var(--s-alta)"></i>Alta<small>Julio y agosto</small></th>
             <td class="price"><span data-cfg="precio-alta">160</span> €<small> /día</small></td>
             <td data-l="Mínimo"><span data-cfg="min-alta">7</span> días</td>
-            <td data-l="Estancias largas"><span data-cfg="precioOferta-alta">150</span> €/día desde <span data-cfg="diasOferta-alta">15</span> días</td>
+            <td data-l="Estancias largas"><span data-cfg="precioOferta-alta">150</span> €/día desde <span data-cfg="diasOferta-alta">15</span> días</td><!--P27--><td class="p27-td" data-promo data-l="Con el 10 % en 2027"><span><b>144</b> €/día desde 7 días</span> <span><b>135</b> €/día desde 15 días</span><small>Clientes que repiten</small></td><!--/P27-->
           </tr>
         </tbody>
       </table>
@@ -912,7 +917,7 @@ pon();setInterval(pon,6e4);document.addEventListener('visibilitychange',function
         <details>
           <summary><span class="acc-ico" aria-hidden="true"><svg class="ico"><use href="#i-euro"/></svg></span>¿Cuánto cuesta alquilar una autocaravana en Málaga?</summary>
           <p>Con Ruta 340 cuesta 120 €/día en temporada baja, 140 €/día en temporada media (junio, septiembre, Semana Santa, Semana Blanca y Carreras de Jerez, según el calendario de cada año) y 160 €/día en temporada alta (julio y agosto), IVA incluido. Reservando 7 días o más en baja o media, el precio baja a 110 y 130 €/día; en alta, a 150 €/día desde 15 días. Incluye kilómetros ilimitados a partir de 4 días y seguro a todo riesgo.</p>
-        </details>
+        </details><!--P27--><details data-promo><summary><span class="acc-ico" aria-hidden="true"><svg class="ico"><use href="#i-euro"/></svg></span>¿Hay algún descuento en 2027?</summary><p>Sí. Para celebrar la nueva web, los clientes que ya han viajado con Ruta 340 tienen un 10 % de descuento en las reservas de 5 días o más con recogida entre el 1 de enero y el 31 de diciembre de 2027. Se aplica también sobre el precio de estancias largas: en temporada baja, 7 días o más se quedan en 99 €/día. Al reservar, marca que ya has viajado con nosotros y verás el precio rebajado.</p></details><!--/P27-->
         <details>
           <summary><span class="acc-ico" aria-hidden="true"><svg class="ico"><use href="#i-road"/></svg></span>¿Alquiláis caravanas en Málaga?</summary>
           <p>Alquilamos una autocaravana, que lleva motor propio, no una caravana de las que se enganchan al coche. Se recoge en Mijas Costa (Málaga) y se conduce con el carnet B.<!--ES--> <a href="autocaravana-caravana-o-camper.html">Diferencias entre autocaravana, caravana y camper</a><!--/ES--></p>
@@ -969,26 +974,132 @@ pon();setInterval(pon,6e4);document.addEventListener('visibilitychange',function
     </div>
   </section>
   <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
   {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {"@type": "Question", "name": "¿Cuánto cuesta alquilar una autocaravana en Málaga?", "acceptedAnswer": {"@type": "Answer", "text": "Con Ruta 340 cuesta 120 €/día en temporada baja, 140 €/día en temporada media (junio, septiembre, Semana Santa, Semana Blanca y Carreras de Jerez, según el calendario de cada año) y 160 €/día en temporada alta (julio y agosto), IVA incluido. Reservando 7 días o más en baja o media, el precio baja a 110 y 130 €/día; en alta, a 150 €/día desde 15 días. Incluye kilómetros ilimitados a partir de 4 días y seguro a todo riesgo."}},
-      {"@type": "Question", "name": "¿Alquiláis caravanas en Málaga?", "acceptedAnswer": {"@type": "Answer", "text": "Alquilamos una autocaravana, que lleva motor propio, no una caravana de las que se enganchan al coche. Se recoge en Mijas Costa (Málaga) y se conduce con el carnet B."}},
-      {"@type": "Question", "name": "¿Cuántos días tengo que alquilarla como mínimo?", "acceptedAnswer": {"@type": "Answer", "text": "3 días en temporada baja y 7 días en temporada media y alta. Si tu viaje combina temporadas, se aplica el mínimo más alto."}},
-      {"@type": "Question", "name": "¿Tiene límite de kilómetros?", "acceptedAnswer": {"@type": "Answer", "text": "No, si alquilas más de 3 días: el kilometraje es ilimitado. En los alquileres de 3 días van incluidos 800 km y cada kilómetro extra cuesta 0,28 €."}},
-      {"@type": "Question", "name": "¿Puedo conducir la autocaravana con el carnet de coche?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. La Roller Team Kronos 284 TL pesa 3.500 kg, así que basta con el carnet B. El conductor debe tener al menos 25 años y más de 2 años de carnet. Si no eres residente en la Unión Europea, necesitas además el permiso de conducir internacional."}},
-      {"@type": "Question", "name": "¿Dónde se recoge y se devuelve la autocaravana?", "acceptedAnswer": {"@type": "Answer", "text": "En Mijas Costa (Málaga), a unos 25 minutos del aeropuerto de Málaga. Tienes parking gratuito para dejar tu coche mientras viajas. También la llevamos a domicilio, al hotel o al aeropuerto en un radio de 40 km (Fuengirola, Benalmádena, Torremolinos, Málaga, Marbella…), con un coste adicional que te indicamos al reservar."}},
-      {"@type": "Question", "name": "¿Cuántas personas pueden viajar y dormir?", "acceptedAnswer": {"@type": "Answer", "text": "Está homologada para 5 personas. Tiene dos camas gemelas en la parte trasera y una cama abatible sobre el salón."}},
-      {"@type": "Question", "name": "¿Cuánto es la fianza?", "acceptedAnswer": {"@type": "Answer", "text": "900 €, que se dejan con tarjeta de crédito al recoger la autocaravana y se devuelven después de revisarla a la vuelta. Si hubiera algún daño que valorar, el plazo máximo es de 30 días. Para confirmar la reserva se paga el 30 % del alquiler y el resto, el día de la recogida."}},
-      {"@type": "Question", "name": "¿Se admiten mascotas?", "acceptedAnswer": {"@type": "Answer", "text": "No. Lo sentimos, pero en la autocaravana no se admiten mascotas."}},
-      {"@type": "Question", "name": "¿Puedo viajar a Portugal u otros países?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Puedes ir a Portugal y a buena parte de Europa (Francia, Italia, Alemania, Reino Unido y otros). Avísanos con una semana de antelación para ampliar el seguro. Incluimos un mapa de carreteras de España y Portugal."}},
-      {"@type": "Question", "name": "Nunca he viajado en autocaravana, ¿es difícil?", "acceptedAnswer": {"@type": "Answer", "text": "No. Antes de salir te explicamos con calma cómo funciona todo (agua, gas, electricidad, vaciado de depósitos) y te damos un manual de viaje. Durante el alquiler tienes asistencia en carretera 24 horas y nuestro teléfono."}},
-      {"@type": "Question", "name": "¿Qué pasa si tengo que cancelar?", "acceptedAnswer": {"@type": "Answer", "text": "Si cancelas con 30 días o más de antelación se cobra el 50 % del alquiler; entre 29 y 16 días, el 80 %; con 15 días o menos se pierde el 100 % de la reserva."}},
-      {"@type": "Question", "name": "¿Y si la autocaravana no está libre en mis fechas?", "acceptedAnswer": {"@type": "Answer", "text": "Escríbenos igualmente. Colaboramos con otras pequeñas empresas de alquiler de autocaravanas de la zona y, si no tenemos disponibilidad, te ponemos en contacto con una de confianza."}},
-      {"@type": "Question", "name": "¿Qué rutas en autocaravana se pueden hacer desde Málaga?", "acceptedAnswer": {"@type": "Answer", "text": "Las favoritas de nuestros clientes son la Costa de la Luz de Cádiz, Huelva y Doñana, el Algarve portugués y el Cabo de Gata en Almería. También los pueblos blancos y Ronda, Granada con la Alpujarra, la Sierra de Cazorla, Córdoba y Sevilla, la costa de Murcia, Extremadura, el Alentejo y Lisboa, o escapadas cortas de 3 días a la Sierra de las Nieves y a Antequera. Los itinerarios día a día, con mapa y campings, están en https://alquiler-autocaravana.com/rutas.html"}}
-    ]
+   "@type": "Question",
+   "name": "¿Cuánto cuesta alquilar una autocaravana en Málaga?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Con Ruta 340 cuesta 120 €/día en temporada baja, 140 €/día en temporada media (junio, septiembre, Semana Santa, Semana Blanca y Carreras de Jerez, según el calendario de cada año) y 160 €/día en temporada alta (julio y agosto), IVA incluido. Reservando 7 días o más en baja o media, el precio baja a 110 y 130 €/día; en alta, a 150 €/día desde 15 días. Incluye kilómetros ilimitados a partir de 4 días y seguro a todo riesgo."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Hay algún descuento en 2027?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sí. Para celebrar la nueva web, los clientes que ya han viajado con Ruta 340 tienen un 10 % de descuento en las reservas de 5 días o más con recogida entre el 1 de enero y el 31 de diciembre de 2027. Se aplica también sobre el precio de estancias largas: en temporada baja, 7 días o más se quedan en 99 €/día. Al reservar, marca que ya has viajado con nosotros y verás el precio rebajado."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Alquiláis caravanas en Málaga?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Alquilamos una autocaravana, que lleva motor propio, no una caravana de las que se enganchan al coche. Se recoge en Mijas Costa (Málaga) y se conduce con el carnet B."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Cuántos días tengo que alquilarla como mínimo?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "3 días en temporada baja y 7 días en temporada media y alta. Si tu viaje combina temporadas, se aplica el mínimo más alto."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Tiene límite de kilómetros?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No, si alquilas más de 3 días: el kilometraje es ilimitado. En los alquileres de 3 días van incluidos 800 km y cada kilómetro extra cuesta 0,28 €."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Puedo conducir la autocaravana con el carnet de coche?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sí. La Roller Team Kronos 284 TL pesa 3.500 kg, así que basta con el carnet B. El conductor debe tener al menos 25 años y más de 2 años de carnet. Si no eres residente en la Unión Europea, necesitas además el permiso de conducir internacional."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Dónde se recoge y se devuelve la autocaravana?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "En Mijas Costa (Málaga), a unos 25 minutos del aeropuerto de Málaga. Tienes parking gratuito para dejar tu coche mientras viajas. También la llevamos a domicilio, al hotel o al aeropuerto en un radio de 40 km (Fuengirola, Benalmádena, Torremolinos, Málaga, Marbella…), con un coste adicional que te indicamos al reservar."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Cuántas personas pueden viajar y dormir?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Está homologada para 5 personas. Tiene dos camas gemelas en la parte trasera y una cama abatible sobre el salón."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Cuánto es la fianza?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "900 €, que se dejan con tarjeta de crédito al recoger la autocaravana y se devuelven después de revisarla a la vuelta. Si hubiera algún daño que valorar, el plazo máximo es de 30 días. Para confirmar la reserva se paga el 30 % del alquiler y el resto, el día de la recogida."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Se admiten mascotas?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Lo sentimos, pero en la autocaravana no se admiten mascotas."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Puedo viajar a Portugal u otros países?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sí. Puedes ir a Portugal y a buena parte de Europa (Francia, Italia, Alemania, Reino Unido y otros). Avísanos con una semana de antelación para ampliar el seguro. Incluimos un mapa de carreteras de España y Portugal."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Nunca he viajado en autocaravana, ¿es difícil?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Antes de salir te explicamos con calma cómo funciona todo (agua, gas, electricidad, vaciado de depósitos) y te damos un manual de viaje. Durante el alquiler tienes asistencia en carretera 24 horas y nuestro teléfono."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Qué pasa si tengo que cancelar?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Si cancelas con 30 días o más de antelación se cobra el 50 % del alquiler; entre 29 y 16 días, el 80 %; con 15 días o menos se pierde el 100 % de la reserva."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Y si la autocaravana no está libre en mis fechas?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Escríbenos igualmente. Colaboramos con otras pequeñas empresas de alquiler de autocaravanas de la zona y, si no tenemos disponibilidad, te ponemos en contacto con una de confianza."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Qué rutas en autocaravana se pueden hacer desde Málaga?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Las favoritas de nuestros clientes son la Costa de la Luz de Cádiz, Huelva y Doñana, el Algarve portugués y el Cabo de Gata en Almería. También los pueblos blancos y Ronda, Granada con la Alpujarra, la Sierra de Cazorla, Córdoba y Sevilla, la costa de Murcia, Extremadura, el Alentejo y Lisboa, o escapadas cortas de 3 días a la Sierra de las Nieves y a Antequera. Los itinerarios día a día, con mapa y campings, están en https://alquiler-autocaravana.com/rutas.html"
+   }
   }
+ ]
+}
   </script>
 
   <!-- CONTACTO Y DATOS CLAVE -->
@@ -1085,10 +1196,10 @@ pon();setInterval(pon,6e4);document.addEventListener('visibilitychange',function
   <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5Zm0 17.2a7.7 7.7 0 0 1-4-1.1l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 1 1 12 19.7Zm4.3-5.8c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.3 6.3 0 0 1-3.1-2.7c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3Z"/></svg>
   <span class="wa-label">¿Hablamos?</span>
 </a>
-<script src="assets/js/config.js"></script>
-<script src="assets/js/i18n.js"></script>
+<script src="assets/js/config.js?v=2"></script>
+<script src="assets/js/i18n.js?v=2"></script>
 <script src="assets/js/viajeros.js"></script>
-<script src="assets/js/main.js?v=9"></script>
+<script src="assets/js/main.js?v=10"></script>
 <script src="assets/js/visita3d.js?v=23" defer></script>
 </body>
 </html>

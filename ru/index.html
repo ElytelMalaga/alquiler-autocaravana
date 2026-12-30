@@ -128,7 +128,7 @@
   </script>
   <link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/styles.css?v=15">
+  <link rel="stylesheet" href="../assets/css/styles.css?v=16">
   <link rel="stylesheet" href="../assets/css/rutas.css?v=10">
 </head>
 <body>
@@ -176,7 +176,7 @@
 
 <a class="skip" href="#contenido">Перейти к содержанию</a>
 
-<header class="site-header">
+<!--P27--><a class="p27-barra" data-promo href="#oferta-2027"><strong>Скидка 10 % в 2027 году</strong> <span>при аренде от 5 дней</span> <u>Подробнее</u><small>Только для клиентов, которые уже путешествовали с Ruta 340</small></a><!--/P27--><header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="index.html" aria-label="Autocaravanas Ruta 340, главная">
       <img src="../assets/img/logo-160.png" alt="Logo Ruta N-340" width="40" height="44">
@@ -292,7 +292,7 @@ pon();setInterval(pon,6e4);document.addEventListener('visibilitychange',function
       </div>
 
       <aside class="book-box" id="book-box" aria-label="Проверка свободных дат">
-        <p class="book-price"><strong>от <span data-cfg="precioOferta-baja">110</span> €</strong> / день</p>
+        <!--P27--><div class="p27-bono" data-promo><p class="p27-chapa">−10 % в 2027</p><small>Только для клиентов, которые уже путешествовали с Ruta 340</small></div><!--/P27--><p class="book-price"><strong>от <span data-cfg="precioOferta-baja">110</span> €</strong> / день</p>
         <p class="book-note">При аренде от <span data-cfg="diasOferta-baja">7</span> дней в низкий сезон. Минимум <span data-cfg="min-baja">3</span> дня.</p>
         <form class="search" id="hero-search" novalidate>
           <label><span>Получение</span><input type="date" name="desde" required></label>
@@ -481,7 +481,12 @@ pon();setInterval(pon,6e4);document.addEventListener('visibilitychange',function
   </section>
 
   <!-- DISPONIBILIDAD -->
-  <section class="section sand dashed booking" id="reservar">
+  <!--P27--><section class="p27" id="oferta-2027" data-promo aria-labelledby="p27-t">
+    <div class="p27-esc p27-dia" aria-hidden="true"><img src="/assets/img/oferta-2027.webp" width="2400" height="1200" alt="" loading="lazy"><img class="p27-van" src="/assets/img/kronos-pie.svg" width="520" height="164" alt="" loading="lazy"></div>
+    <div class="p27-esc p27-noche" aria-hidden="true"><img src="/assets/img/oferta-navidad.webp" width="2400" height="1300" alt="" loading="lazy"><img class="p27-van" src="/assets/img/kronos-noche.svg" width="520" height="164" alt="" loading="lazy"></div>
+    <div class="wrap"><div class="p27-tx"><p class="p27-k p27-dia">Празднуем запуск нового сайта</p><p class="p27-k p27-noche">С праздниками! Мы запустили новый сайт</p><h2 id="p27-t">Весь 2027 год со скидкой 10 %</h2><p>При аренде от 5 дней. Выберите даты, отметьте, что уже путешествовали с нами, и увидите свою цену.</p><a class="btn btn-accent btn-lg" href="#reservar">Выбрать даты</a><small><b>Только для клиентов, которые уже путешествовали с Ruta 340.</b> При аренде от 5 дней, включая день получения и день возврата, с получением с 1 января по 31 декабря 2027 года. При наличии свободных дат.</small></div></div>
+  </section>
+  <!--/P27--><section class="section sand dashed booking" id="reservar">
     <div class="wrap">
       <div class="section-head">
         <h2>Свободные даты и цена</h2>
@@ -547,25 +552,25 @@ pon();setInterval(pon,6e4);document.addEventListener('visibilitychange',function
         <p>Цена за день с НДС, полной страховкой и оснащением, пробег без ограничений от 4 дней. Чем больше дней, тем выгоднее.</p>
       </div>
       <table class="price-table">
-        <thead><tr><th scope="col">Сезон</th><th scope="col">Цена</th><th scope="col">Минимум</th><th scope="col">Длительная аренда</th></tr></thead>
+        <thead><tr><th scope="col">Сезон</th><th scope="col">Цена</th><th scope="col">Минимум</th><th scope="col">Длительная аренда</th><!--P27--><th scope="col" data-promo>Со скидкой 10 % в 2027</th><!--/P27--></tr></thead>
         <tbody>
           <tr>
             <th scope="row"><i class="swatch" style="background:var(--s-baja)"></i>Низкий<small>С января по май и с октября по декабрь</small></th>
             <td class="price"><span data-cfg="precio-baja">120</span> €<small> /день</small></td>
             <td data-l="Mínimo"><span data-cfg="min-baja">3</span> дн.</td>
-            <td data-l="Estancias largas"><span data-cfg="precioOferta-baja">110</span> €/день от <span data-cfg="diasOferta-baja">7</span> дн.</td>
+            <td data-l="Estancias largas"><span data-cfg="precioOferta-baja">110</span> €/день от <span data-cfg="diasOferta-baja">7</span> дн.</td><!--P27--><td class="p27-td" data-promo data-l="Со скидкой 10 % в 2027"><span><b>108</b> €/день от 5 дн.</span> <span><b>99</b> €/день от 7 дн.</span><small>Для наших клиентов</small></td><!--/P27-->
           </tr>
           <tr>
             <th scope="row"><i class="swatch" style="background:var(--s-media)"></i>Средний<small>Июнь, сентябрь, Страстная неделя, Семана-Бланка и мотогонки в Хересе</small><small class="note-cost">Даты — по календарю каждого года</small></th>
             <td class="price"><span data-cfg="precio-media">140</span> €<small> /день</small></td>
             <td data-l="Mínimo"><span data-cfg="min-media">7</span> дн.</td>
-            <td data-l="Estancias largas"><span data-cfg="precioOferta-media">130</span> €/день от <span data-cfg="diasOferta-media">7</span> дн.</td>
+            <td data-l="Estancias largas"><span data-cfg="precioOferta-media">130</span> €/день от <span data-cfg="diasOferta-media">7</span> дн.</td><!--P27--><td class="p27-td" data-promo data-l="Со скидкой 10 % в 2027"><span><b>117</b> €/день от 7 дн.</span><small>Для наших клиентов</small></td><!--/P27-->
           </tr>
           <tr>
             <th scope="row"><i class="swatch" style="background:var(--s-alta)"></i>Высокий<small>Июль и август</small></th>
             <td class="price"><span data-cfg="precio-alta">160</span> €<small> /день</small></td>
             <td data-l="Mínimo"><span data-cfg="min-alta">7</span> дн.</td>
-            <td data-l="Estancias largas"><span data-cfg="precioOferta-alta">150</span> €/день от <span data-cfg="diasOferta-alta">15</span> дн.</td>
+            <td data-l="Estancias largas"><span data-cfg="precioOferta-alta">150</span> €/день от <span data-cfg="diasOferta-alta">15</span> дн.</td><!--P27--><td class="p27-td" data-promo data-l="Со скидкой 10 % в 2027"><span><b>144</b> €/день от 7 дн.</span> <span><b>135</b> €/день от 15 дн.</span><small>Для наших клиентов</small></td><!--/P27-->
           </tr>
         </tbody>
       </table>
@@ -920,7 +925,7 @@ pon();setInterval(pon,6e4);document.addEventListener('visibilitychange',function
         <details>
           <summary><span class="acc-ico" aria-hidden="true"><svg class="ico"><use href="#i-euro"/></svg></span>Сколько стоит аренда автодома в Малаге?</summary>
           <p>У Ruta 340 это стоит 120 € в день в низкий сезон, 140 € в день в средний сезон (июнь, сентябрь, Страстная неделя, Семана-Бланка и мотогонки в Хересе — по календарю каждого года) и 160 € в день в высокий сезон (июль и август), с НДС. При аренде от 7 дней в низкий и средний сезон цена снижается до 110 и 130 € в день; в высокий — до 150 € в день от 15 дней. Пробег без ограничений от 4 дней и полная страховка включены.</p>
-        </details>
+        </details><!--P27--><details data-promo><summary><span class="acc-ico" aria-hidden="true"><svg class="ico"><use href="#i-euro"/></svg></span>Есть ли скидка в 2027 году?</summary><p>Да. В честь запуска нового сайта клиенты, которые уже путешествовали с Ruta 340, получают скидку 10 % на аренду от 5 дней с получением с 1 января по 31 декабря 2027 года. Она применяется и к цене длительной аренды: в низкий сезон 7 дней и более обойдутся в 99 €/день. При бронировании отметьте, что уже путешествовали с нами, и увидите цену со скидкой.</p></details><!--/P27-->
         <details>
           <summary><span class="acc-ico" aria-hidden="true"><svg class="ico"><use href="#i-road"/></svg></span>Вы сдаёте в аренду прицепы-дачи в Малаге?</summary>
           <p>Мы сдаём автодом с собственным двигателем, а не прицеп-дачу, который цепляют к машине. Его забирают в Михас-Коста (Малага), для управления достаточно прав категории B.</p>
@@ -977,124 +982,132 @@ pon();setInterval(pon,6e4);document.addEventListener('visibilitychange',function
     </div>
   </section>
   <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
   {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Сколько стоит аренда автодома в Малаге?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "У Ruta 340 это стоит 120 € в день в низкий сезон, 140 € в день в средний сезон (июнь, сентябрь, Страстная неделя, Семана-Бланка и мотогонки в Хересе — по календарю каждого года) и 160 € в день в высокий сезон (июль и август), с НДС. При аренде от 7 дней в низкий и средний сезон цена снижается до 110 и 130 € в день; в высокий — до 150 € в день от 15 дней. Пробег без ограничений от 4 дней и полная страховка включены."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Вы сдаёте в аренду прицепы-дачи в Малаге?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Мы сдаём автодом с собственным двигателем, а не прицеп-дачу, который цепляют к машине. Его забирают в Михас-Коста (Малага), для управления достаточно прав категории B."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Какой минимальный срок аренды?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "3 дня в низкий сезон и 7 дней в средний и высокий. Если поездка захватывает несколько сезонов, действует самый большой минимум."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Есть ли ограничение пробега?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Нет, если вы арендуете больше чем на 3 дня: пробег не ограничен. При аренде на 3 дня включено 800 км, каждый дополнительный километр стоит 0,28 €."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Можно ли водить автодом с обычными правами?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Да. Roller Team Kronos 284 TL весит 3500 кг, поэтому достаточно прав категории B. Водителю должно быть не меньше 25 лет, стаж — больше 2 лет. Если вы не живёте в Евросоюзе, нужны ещё международные права."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Где получать и возвращать автодом?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "В Михас-Коста (Малага), примерно в 25 минутах от аэропорта Малаги. На время поездки свою машину можно бесплатно оставить у нас. Мы также доставим автодом к дому, в отель или в аэропорт в радиусе 40 км (Фуэнхирола, Бенальмадена, Торремолинос, Малага, Марбелья…) за дополнительную плату, которую сообщим при бронировании."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Сколько человек может ехать и спать?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Автодом рассчитан на 5 человек. Сзади две отдельные кровати, над салоном — подъёмная кровать."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Какой залог?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "900 €, которые вносятся кредитной картой при получении автодома и возвращаются после его осмотра по возвращении. Если нужно оценить повреждение, срок — максимум 30 дней. Для подтверждения брони оплачивается 30 % стоимости аренды, остаток — в день получения."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Можно с домашними животными?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Нет. К сожалению, с домашними животными в автодом нельзя."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Можно поехать в Португалию или другие страны?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Да. Можно ехать в Португалию и бо́льшую часть Европы (Франция, Италия, Германия, Великобритания и другие). Предупредите нас за неделю, чтобы расширить страховку. Карта дорог Испании и Португалии входит в комплект."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Я никогда не ездил(а) на автодоме. Это сложно?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Нет. Перед выездом мы спокойно объясним, как всё работает (вода, газ, электричество, слив баков), и дадим инструкцию. Во время аренды у вас круглосуточная помощь на дороге и наш телефон."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Что если придётся отменить?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "При отмене за 30 дней и раньше удерживается 50 % стоимости аренды; за 29–16 дней — 80 %; за 15 дней и меньше предоплата не возвращается."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "А если автодом занят на мои даты?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Всё равно напишите. Мы сотрудничаем с другими небольшими прокатами автодомов в округе и, если у нас всё занято, свяжем вас с надёжным партнёром."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Какие маршруты на автодоме можно проехать из Малаги?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Любимые маршруты наших клиентов — Коста-де-ла-Лус в Кадисе, Уэльва и Доньяна, португальский Алгарве и Кабо-де-Гата в Альмерии. А ещё белые деревни и Ронда, Гранада с Альпухаррой, Сьерра-де-Касорла, Кордова и Севилья, побережье Мурсии, Эстремадура, Алентежу и Лиссабон или короткие поездки на 3 дня в Сьерра-де-лас-Ньевес и Антекеру. Маршруты по дням, с картой и кемпингами: https://alquiler-autocaravana.com/ru/rutas.html"
-        }
-      }
-    ]
+   "@type": "Question",
+   "name": "Сколько стоит аренда автодома в Малаге?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "У Ruta 340 это стоит 120 € в день в низкий сезон, 140 € в день в средний сезон (июнь, сентябрь, Страстная неделя, Семана-Бланка и мотогонки в Хересе — по календарю каждого года) и 160 € в день в высокий сезон (июль и август), с НДС. При аренде от 7 дней в низкий и средний сезон цена снижается до 110 и 130 € в день; в высокий — до 150 € в день от 15 дней. Пробег без ограничений от 4 дней и полная страховка включены."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Есть ли скидка в 2027 году?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Да. В честь запуска нового сайта клиенты, которые уже путешествовали с Ruta 340, получают скидку 10 % на аренду от 5 дней с получением с 1 января по 31 декабря 2027 года. Она применяется и к цене длительной аренды: в низкий сезон 7 дней и более обойдутся в 99 €/день. При бронировании отметьте, что уже путешествовали с нами, и увидите цену со скидкой."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Вы сдаёте в аренду прицепы-дачи в Малаге?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Мы сдаём автодом с собственным двигателем, а не прицеп-дачу, который цепляют к машине. Его забирают в Михас-Коста (Малага), для управления достаточно прав категории B."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Какой минимальный срок аренды?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "3 дня в низкий сезон и 7 дней в средний и высокий. Если поездка захватывает несколько сезонов, действует самый большой минимум."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Есть ли ограничение пробега?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Нет, если вы арендуете больше чем на 3 дня: пробег не ограничен. При аренде на 3 дня включено 800 км, каждый дополнительный километр стоит 0,28 €."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Можно ли водить автодом с обычными правами?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Да. Roller Team Kronos 284 TL весит 3500 кг, поэтому достаточно прав категории B. Водителю должно быть не меньше 25 лет, стаж — больше 2 лет. Если вы не живёте в Евросоюзе, нужны ещё международные права."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Где получать и возвращать автодом?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "В Михас-Коста (Малага), примерно в 25 минутах от аэропорта Малаги. На время поездки свою машину можно бесплатно оставить у нас. Мы также доставим автодом к дому, в отель или в аэропорт в радиусе 40 км (Фуэнхирола, Бенальмадена, Торремолинос, Малага, Марбелья…) за дополнительную плату, которую сообщим при бронировании."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Сколько человек может ехать и спать?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Автодом рассчитан на 5 человек. Сзади две отдельные кровати, над салоном — подъёмная кровать."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Какой залог?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "900 €, которые вносятся кредитной картой при получении автодома и возвращаются после его осмотра по возвращении. Если нужно оценить повреждение, срок — максимум 30 дней. Для подтверждения брони оплачивается 30 % стоимости аренды, остаток — в день получения."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Можно с домашними животными?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Нет. К сожалению, с домашними животными в автодом нельзя."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Можно поехать в Португалию или другие страны?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Да. Можно ехать в Португалию и бо́льшую часть Европы (Франция, Италия, Германия, Великобритания и другие). Предупредите нас за неделю, чтобы расширить страховку. Карта дорог Испании и Португалии входит в комплект."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Я никогда не ездил(а) на автодоме. Это сложно?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Нет. Перед выездом мы спокойно объясним, как всё работает (вода, газ, электричество, слив баков), и дадим инструкцию. Во время аренды у вас круглосуточная помощь на дороге и наш телефон."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Что если придётся отменить?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "При отмене за 30 дней и раньше удерживается 50 % стоимости аренды; за 29–16 дней — 80 %; за 15 дней и меньше предоплата не возвращается."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "А если автодом занят на мои даты?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Всё равно напишите. Мы сотрудничаем с другими небольшими прокатами автодомов в округе и, если у нас всё занято, свяжем вас с надёжным партнёром."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Какие маршруты на автодоме можно проехать из Малаги?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Любимые маршруты наших клиентов — Коста-де-ла-Лус в Кадисе, Уэльва и Доньяна, португальский Алгарве и Кабо-де-Гата в Альмерии. А ещё белые деревни и Ронда, Гранада с Альпухаррой, Сьерра-де-Касорла, Кордова и Севилья, побережье Мурсии, Эстремадура, Алентежу и Лиссабон или короткие поездки на 3 дня в Сьерра-де-лас-Ньевес и Антекеру. Маршруты по дням, с картой и кемпингами: https://alquiler-autocaravana.com/ru/rutas.html"
+   }
   }
+ ]
+}
   </script>
 
   <!-- CONTACTO Y DATOS CLAVE -->
@@ -1191,10 +1204,10 @@ pon();setInterval(pon,6e4);document.addEventListener('visibilitychange',function
   <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5Zm0 17.2a7.7 7.7 0 0 1-4-1.1l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 1 1 12 19.7Zm4.3-5.8c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.3 6.3 0 0 1-3.1-2.7c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3Z"/></svg>
   <span class="wa-label">Поговорим?</span>
 </a>
-<script src="../assets/js/config.js"></script>
-<script src="../assets/js/i18n.js"></script>
+<script src="../assets/js/config.js?v=2"></script>
+<script src="../assets/js/i18n.js?v=2"></script>
 <script src="../assets/js/viajeros.js"></script>
-<script src="../assets/js/main.js?v=9"></script>
+<script src="../assets/js/main.js?v=10"></script>
 <script src="../assets/js/visita3d.js?v=23" defer></script>
 </body>
 </html>

@@ -26,6 +26,12 @@ window.RUTA340 = {
   kmAlquilerCorto: 800,
   precioKmExtra: 0.28,
 
+  // PROMOCIÓN: descuento sobre el precio total (0.10 = 10 %). Vale para reservas con
+  // recogida entre "desde" y "hasta" y de "minDias" días o más, contando recogida y devolución.
+  // Pasada la fecha "hasta" desaparece sola de la web. Los carteles y textos los pone promo.py
+  // Es solo para clientes que ya han viajado: al reservar tienen que marcarlo y os llega escrito en el mensaje.
+  promo: { descuento: 0.10, minDias: 5, desde: '2027-01-01', hasta: '2027-12-31' },
+
   // Temporadas. "nivel" sirve para saber cuál manda cuando se solapan.
   // precioOferta se aplica a partir de "diasOferta" días de alquiler.
   temporadas: {

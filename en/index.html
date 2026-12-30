@@ -128,7 +128,7 @@
   </script>
   <link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/styles.css?v=15">
+  <link rel="stylesheet" href="../assets/css/styles.css?v=16">
   <link rel="stylesheet" href="../assets/css/rutas.css?v=10">
 </head>
 <body>
@@ -176,7 +176,7 @@
 
 <a class="skip" href="#contenido">Skip to content</a>
 
-<header class="site-header">
+<!--P27--><a class="p27-barra" data-promo href="#oferta-2027"><strong>10% off in 2027</strong> <span>on bookings of 5 days or more</span> <u>See the offer</u><small>Only for customers who have already travelled with Ruta 340</small></a><!--/P27--><header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="index.html" aria-label="Autocaravanas Ruta 340, home">
       <img src="../assets/img/logo-160.png" alt="Logo Ruta N-340" width="40" height="44">
@@ -292,7 +292,7 @@ pon();setInterval(pon,6e4);document.addEventListener('visibilitychange',function
       </div>
 
       <aside class="book-box" id="book-box" aria-label="Availability check">
-        <p class="book-price"><strong>from <span data-cfg="precioOferta-baja">110</span> €</strong> / day</p>
+        <!--P27--><div class="p27-bono" data-promo><p class="p27-chapa">−10% in 2027</p><small>Only for customers who have already travelled with Ruta 340</small></div><!--/P27--><p class="book-price"><strong>from <span data-cfg="precioOferta-baja">110</span> €</strong> / day</p>
         <p class="book-note">For stays of <span data-cfg="diasOferta-baja">7</span> days or more in low season. Minimum <span data-cfg="min-baja">3</span> days.</p>
         <form class="search" id="hero-search" novalidate>
           <label><span>Pick-up</span><input type="date" name="desde" required></label>
@@ -481,7 +481,12 @@ pon();setInterval(pon,6e4);document.addEventListener('visibilitychange',function
   </section>
 
   <!-- DISPONIBILIDAD -->
-  <section class="section sand dashed booking" id="reservar">
+  <!--P27--><section class="p27" id="oferta-2027" data-promo aria-labelledby="p27-t">
+    <div class="p27-esc p27-dia" aria-hidden="true"><img src="/assets/img/oferta-2027.webp" width="2400" height="1200" alt="" loading="lazy"><img class="p27-van" src="/assets/img/kronos-pie.svg" width="520" height="164" alt="" loading="lazy"></div>
+    <div class="p27-esc p27-noche" aria-hidden="true"><img src="/assets/img/oferta-navidad.webp" width="2400" height="1300" alt="" loading="lazy"><img class="p27-van" src="/assets/img/kronos-noche.svg" width="520" height="164" alt="" loading="lazy"></div>
+    <div class="wrap"><div class="p27-tx"><p class="p27-k p27-dia">We are celebrating our new website</p><p class="p27-k p27-noche">Happy holidays: we have a new website!</p><h2 id="p27-t">10% off all through 2027</h2><p>On bookings of 5 days or more. Choose your dates, tick that you have already travelled with us and see your price.</p><a class="btn btn-accent btn-lg" href="#reservar">Choose my dates</a><small><b>Only for customers who have already travelled with Ruta 340.</b> For bookings of 5 days or more, counting pick-up and return days, with pick-up from 1 January to 31 December 2027. Subject to availability.</small></div></div>
+  </section>
+  <!--/P27--><section class="section sand dashed booking" id="reservar">
     <div class="wrap">
       <div class="section-head">
         <h2>Availability and price</h2>
@@ -547,25 +552,25 @@ pon();setInterval(pon,6e4);document.addEventListener('visibilitychange',function
         <p>Daily price including VAT, fully comprehensive insurance and equipment, with unlimited kilometres from 4 days. The more days, the better the price.</p>
       </div>
       <table class="price-table">
-        <thead><tr><th scope="col">Season</th><th scope="col">Price</th><th scope="col">Minimum</th><th scope="col">Long stays</th></tr></thead>
+        <thead><tr><th scope="col">Season</th><th scope="col">Price</th><th scope="col">Minimum</th><th scope="col">Long stays</th><!--P27--><th scope="col" data-promo>With 10% off in 2027</th><!--/P27--></tr></thead>
         <tbody>
           <tr>
             <th scope="row"><i class="swatch" style="background:var(--s-baja)"></i>Low<small>January to May and October to December</small></th>
             <td class="price"><span data-cfg="precio-baja">120</span> €<small> /day</small></td>
             <td data-l="Mínimo"><span data-cfg="min-baja">3</span> days</td>
-            <td data-l="Estancias largas"><span data-cfg="precioOferta-baja">110</span> €/day from <span data-cfg="diasOferta-baja">7</span> days</td>
+            <td data-l="Estancias largas"><span data-cfg="precioOferta-baja">110</span> €/day from <span data-cfg="diasOferta-baja">7</span> days</td><!--P27--><td class="p27-td" data-promo data-l="With 10% off in 2027"><span><b>108</b> €/day from 5 days</span> <span><b>99</b> €/day from 7 days</span><small>Returning customers</small></td><!--/P27-->
           </tr>
           <tr>
             <th scope="row"><i class="swatch" style="background:var(--s-media)"></i>Mid<small>June, September, Easter week, Semana Blanca and the Jerez motorcycle races</small><small class="note-cost">Dates according to each year's calendar</small></th>
             <td class="price"><span data-cfg="precio-media">140</span> €<small> /day</small></td>
             <td data-l="Mínimo"><span data-cfg="min-media">7</span> days</td>
-            <td data-l="Estancias largas"><span data-cfg="precioOferta-media">130</span> €/day from <span data-cfg="diasOferta-media">7</span> days</td>
+            <td data-l="Estancias largas"><span data-cfg="precioOferta-media">130</span> €/day from <span data-cfg="diasOferta-media">7</span> days</td><!--P27--><td class="p27-td" data-promo data-l="With 10% off in 2027"><span><b>117</b> €/day from 7 days</span><small>Returning customers</small></td><!--/P27-->
           </tr>
           <tr>
             <th scope="row"><i class="swatch" style="background:var(--s-alta)"></i>High<small>July and August</small></th>
             <td class="price"><span data-cfg="precio-alta">160</span> €<small> /day</small></td>
             <td data-l="Mínimo"><span data-cfg="min-alta">7</span> days</td>
-            <td data-l="Estancias largas"><span data-cfg="precioOferta-alta">150</span> €/day from <span data-cfg="diasOferta-alta">15</span> days</td>
+            <td data-l="Estancias largas"><span data-cfg="precioOferta-alta">150</span> €/day from <span data-cfg="diasOferta-alta">15</span> days</td><!--P27--><td class="p27-td" data-promo data-l="With 10% off in 2027"><span><b>144</b> €/day from 7 days</span> <span><b>135</b> €/day from 15 days</span><small>Returning customers</small></td><!--/P27-->
           </tr>
         </tbody>
       </table>
@@ -920,7 +925,7 @@ pon();setInterval(pon,6e4);document.addEventListener('visibilitychange',function
         <details>
           <summary><span class="acc-ico" aria-hidden="true"><svg class="ico"><use href="#i-euro"/></svg></span>How much does it cost to rent a motorhome in Málaga?</summary>
           <p>With Ruta 340 it costs €120/day in low season, €140/day in mid season (June, September, Easter week, Semana Blanca and the Jerez motorcycle races, according to each year's calendar) and €160/day in high season (July and August), VAT included. Booking 7 days or more in low or mid season, the price drops to €110 and €130/day; in high season, to €150/day from 15 days. Unlimited kilometres from 4 days and fully comprehensive insurance are included.</p>
-        </details>
+        </details><!--P27--><details data-promo><summary><span class="acc-ico" aria-hidden="true"><svg class="ico"><use href="#i-euro"/></svg></span>Is there a discount in 2027?</summary><p>Yes. To celebrate our new website, customers who have already travelled with Ruta 340 get 10% off bookings of 5 days or more with pick-up between 1 January and 31 December 2027. It also applies to the long-stay price: in low season, 7 days or more come down to 99 €/day. When booking, tick that you have already travelled with us and you will see the reduced price.</p></details><!--/P27-->
         <details>
           <summary><span class="acc-ico" aria-hidden="true"><svg class="ico"><use href="#i-road"/></svg></span>Do you hire out caravans in Málaga?</summary>
           <p>We hire out a motorhome, which has its own engine, not a caravan that is towed by a car. You pick it up in Mijas Costa (Málaga) and drive it with a category B licence.</p>
@@ -977,124 +982,132 @@ pon();setInterval(pon,6e4);document.addEventListener('visibilitychange',function
     </div>
   </section>
   <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
   {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "How much does it cost to rent a motorhome in Málaga?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "With Ruta 340 it costs €120/day in low season, €140/day in mid season (June, September, Easter week, Semana Blanca and the Jerez motorcycle races, according to each year's calendar) and €160/day in high season (July and August), VAT included. Booking 7 days or more in low or mid season, the price drops to €110 and €130/day; in high season, to €150/day from 15 days. Unlimited kilometres from 4 days and fully comprehensive insurance are included."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Do you hire out caravans in Málaga?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "We hire out a motorhome, which has its own engine, not a caravan that is towed by a car. You pick it up in Mijas Costa (Málaga) and drive it with a category B licence."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What is the minimum rental period?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "3 days in low season and 7 days in mid and high season. If your trip spans several seasons, the highest minimum applies."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Is there a mileage limit?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Not if you rent for more than 3 days: mileage is unlimited. 3-day rentals include 800 km and each extra kilometre costs €0.28."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Can I drive the motorhome with a car licence?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. The Roller Team Kronos 284 TL weighs 3,500 kg, so a category B licence is enough. The driver must be at least 25 and have held the licence for more than 2 years. If you are not an EU resident, you also need an International Driving Permit."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Where do I pick up and return the motorhome?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "In Mijas Costa (Málaga), about 25 minutes from Málaga airport. There is free parking for your car while you travel. We can also deliver it to your home, hotel or the airport within 40 km (Fuengirola, Benalmádena, Torremolinos, Málaga, Marbella…) for an extra charge that we tell you when you book."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How many people can travel and sleep in it?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "It is approved for 5 people. It has two twin beds at the back and a drop-down bed above the lounge."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How much is the deposit?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "€900, left on a credit card when you collect the motorhome and returned after we have checked it on your return. If any damage needs assessing, the maximum period is 30 days. To confirm the booking you pay 30 % of the rental, and the rest on pick-up day."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Are pets allowed?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "No. Sorry, pets are not allowed in the motorhome."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Can I travel to Portugal or other countries?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. You can go to Portugal and much of Europe (France, Italy, Germany, the United Kingdom and others). Let us know a week in advance so we can extend the insurance. We include a road map of Spain and Portugal."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "I've never travelled in a motorhome. Is it difficult?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "No. Before you leave we calmly explain how everything works (water, gas, electricity, emptying the tanks) and give you a travel manual. During the rental you have 24-hour roadside assistance and our phone number."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What if I have to cancel?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "If you cancel 30 days or more in advance, 50 % of the rental is charged; between 29 and 16 days, 80 %; with 15 days or less, 100 % of the booking is lost."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What if the motorhome isn't free on my dates?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Message us anyway. We work with other small motorhome rental businesses in the area and, if we're not available, we'll put you in touch with one we trust."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Which motorhome routes can you do from Málaga?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Our customers' favourites are the Costa de la Luz in Cádiz, Huelva and Doñana, the Portuguese Algarve and Cabo de Gata in Almería. Also the white villages and Ronda, Granada with the Alpujarra, the Sierra de Cazorla, Córdoba and Seville, the Murcia coast, Extremadura, the Alentejo and Lisbon, or short 3-day trips to the Sierra de las Nieves and Antequera. The day-by-day itineraries, with maps and campsites, are at https://alquiler-autocaravana.com/en/rutas.html"
-        }
-      }
-    ]
+   "@type": "Question",
+   "name": "How much does it cost to rent a motorhome in Málaga?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "With Ruta 340 it costs €120/day in low season, €140/day in mid season (June, September, Easter week, Semana Blanca and the Jerez motorcycle races, according to each year's calendar) and €160/day in high season (July and August), VAT included. Booking 7 days or more in low or mid season, the price drops to €110 and €130/day; in high season, to €150/day from 15 days. Unlimited kilometres from 4 days and fully comprehensive insurance are included."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is there a discount in 2027?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. To celebrate our new website, customers who have already travelled with Ruta 340 get 10% off bookings of 5 days or more with pick-up between 1 January and 31 December 2027. It also applies to the long-stay price: in low season, 7 days or more come down to 99 €/day. When booking, tick that you have already travelled with us and you will see the reduced price."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do you hire out caravans in Málaga?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "We hire out a motorhome, which has its own engine, not a caravan that is towed by a car. You pick it up in Mijas Costa (Málaga) and drive it with a category B licence."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the minimum rental period?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "3 days in low season and 7 days in mid and high season. If your trip spans several seasons, the highest minimum applies."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is there a mileage limit?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Not if you rent for more than 3 days: mileage is unlimited. 3-day rentals include 800 km and each extra kilometre costs €0.28."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I drive the motorhome with a car licence?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. The Roller Team Kronos 284 TL weighs 3,500 kg, so a category B licence is enough. The driver must be at least 25 and have held the licence for more than 2 years. If you are not an EU resident, you also need an International Driving Permit."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Where do I pick up and return the motorhome?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "In Mijas Costa (Málaga), about 25 minutes from Málaga airport. There is free parking for your car while you travel. We can also deliver it to your home, hotel or the airport within 40 km (Fuengirola, Benalmádena, Torremolinos, Málaga, Marbella…) for an extra charge that we tell you when you book."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How many people can travel and sleep in it?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It is approved for 5 people. It has two twin beds at the back and a drop-down bed above the lounge."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How much is the deposit?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "€900, left on a credit card when you collect the motorhome and returned after we have checked it on your return. If any damage needs assessing, the maximum period is 30 days. To confirm the booking you pay 30 % of the rental, and the rest on pick-up day."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Are pets allowed?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Sorry, pets are not allowed in the motorhome."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I travel to Portugal or other countries?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. You can go to Portugal and much of Europe (France, Italy, Germany, the United Kingdom and others). Let us know a week in advance so we can extend the insurance. We include a road map of Spain and Portugal."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "I've never travelled in a motorhome. Is it difficult?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Before you leave we calmly explain how everything works (water, gas, electricity, emptying the tanks) and give you a travel manual. During the rental you have 24-hour roadside assistance and our phone number."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What if I have to cancel?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "If you cancel 30 days or more in advance, 50 % of the rental is charged; between 29 and 16 days, 80 %; with 15 days or less, 100 % of the booking is lost."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What if the motorhome isn't free on my dates?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Message us anyway. We work with other small motorhome rental businesses in the area and, if we're not available, we'll put you in touch with one we trust."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Which motorhome routes can you do from Málaga?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Our customers' favourites are the Costa de la Luz in Cádiz, Huelva and Doñana, the Portuguese Algarve and Cabo de Gata in Almería. Also the white villages and Ronda, Granada with the Alpujarra, the Sierra de Cazorla, Córdoba and Seville, the Murcia coast, Extremadura, the Alentejo and Lisbon, or short 3-day trips to the Sierra de las Nieves and Antequera. The day-by-day itineraries, with maps and campsites, are at https://alquiler-autocaravana.com/en/rutas.html"
+   }
   }
+ ]
+}
   </script>
 
   <!-- CONTACTO Y DATOS CLAVE -->
@@ -1191,10 +1204,10 @@ pon();setInterval(pon,6e4);document.addEventListener('visibilitychange',function
   <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5Zm0 17.2a7.7 7.7 0 0 1-4-1.1l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 1 1 12 19.7Zm4.3-5.8c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.3 6.3 0 0 1-3.1-2.7c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3Z"/></svg>
   <span class="wa-label">Let's talk</span>
 </a>
-<script src="../assets/js/config.js"></script>
-<script src="../assets/js/i18n.js"></script>
+<script src="../assets/js/config.js?v=2"></script>
+<script src="../assets/js/i18n.js?v=2"></script>
 <script src="../assets/js/viajeros.js"></script>
-<script src="../assets/js/main.js?v=9"></script>
+<script src="../assets/js/main.js?v=10"></script>
 <script src="../assets/js/visita3d.js?v=23" defer></script>
 </body>
 </html>

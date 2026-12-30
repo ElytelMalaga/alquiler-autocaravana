@@ -8,8 +8,9 @@
   // Decoración de Navidad: sale sola el 1 de diciembre y se quita el 8 de enero
   const nm = new Date().getMonth(), yo = document.currentScript;
   if (yo && (nm === 11 || (nm === 0 && new Date().getDate() < 8))) {
+    document.querySelector('.p27')?.classList.add('p27-nav');
     const l = document.createElement('link'), n = document.createElement('script');
-    l.rel = 'stylesheet'; l.href = new URL('../css/navidad.css?v=3', yo.src).href; l.onload = () => document.body.append(n); n.src = new URL('navidad.js?v=3', yo.src).href; document.head.append(l);
+    l.rel = 'stylesheet'; l.href = new URL('../css/navidad.css?v=4', yo.src).href; l.onload = () => document.body.append(n); n.src = new URL('navidad.js?v=4', yo.src).href; document.head.append(l);
   }
   // Paisaje del final de la página: recoge el color de la última sección para que no haya corte
   const pieW = document.querySelector('.site-footer');
@@ -81,6 +82,10 @@
       if (values[el.dataset.cfg] !== undefined) el.textContent = values[el.dataset.cfg];
     });
   }
+
+  /* ---------- Promoción: pasada la fecha se esconde sola ---------- */
+  const PROMO = C && C.promo && T.promo && new Date() < new Date(C.promo.hasta + 'T23:59:59') ? C.promo : null;
+  if (!PROMO) { $$('[data-promo]').forEach(e => e.remove()); $$('[data-sin-promo]').forEach(e => { e.hidden = false; }); }
 
   /* ---------- Cookies ---------- */
   const KEY = 'ruta340-cookies';
@@ -459,11 +464,20 @@
       if (t.minDias > min) { min = t.minDias; minSeason = t; minId = s; }
       return { s, t, c, precio, oferta };
     });
-    return { days, lines, total, min, minSeason, minId, ok: days >= min };
+    // Promoción: descuento sobre el total si la recogida cae dentro de las fechas
+    const enPromo = !!PROMO && start >= parse(PROMO.desde) && start <= parse(PROMO.hasta);
+    const conPromo = enPromo && days >= PROMO.minDias && days >= min;   // solo para quien ya ha viajado: lo marca en el resumen
+    const dto = conPromo && yaCliente ? Math.round(total * PROMO.descuento * 100) / 100 : 0;
+    const faltan = enPromo && days < PROMO.minDias ? PROMO.minDias - days : 0;
+    return { days, lines, antes: total, conPromo, dto, faltan, total: total - dto, min, minSeason, minId, ok: days >= min };
   }
 
-  let current = null;
-  function updateSummary() {
+  let current = null, yaCliente = false;
+  summaryBody.addEventListener('change', e => {
+    if (e.target.id !== 'ya-cliente') return;
+    yaCliente = e.target.checked; updateSummary(true); $('#ya-cliente').focus();
+  });
+  function updateSummary(soloPrecio) {
     if (!start) {
       summaryBody.innerHTML = `<p class="muted">${T.noDates}</p>`;
       form.hidden = true; current = null; return;
@@ -481,12 +495,16 @@
     const lines = q.lines.map(l => `<li><span>${l.c} ${l.c === 1 ? T.day : T.days} · ${T.seasonShort[l.s]}${l.oferta ? `<span class="tag">${T.offer}</span>` : ''}</span><span>${l.precio} ${T.perDay}</span></li>`).join('');
     summaryBody.innerHTML = dates + `
       <ul class="sum-lines">${lines}</ul>
+      ${q.conPromo ? `<label class="check sum-cliente"><input type="checkbox" id="ya-cliente"${yaCliente ? ' checked' : ''}> <span>${T.promo.check(Math.round(PROMO.descuento * 100))}</span></label>` : ''}
+      ${q.dto ? `<div class="sum-sub"><span>${T.promo.before}</span><s>${euro(q.antes)}</s></div><div class="sum-dto"><span>${T.promo.line(Math.round(PROMO.descuento * 100))}</span><strong>−${euro(q.dto)}</strong></div>` : ''}
       <div class="sum-total"><span>${q.days} ${T.days}</span><span>${euro(q.total)}</span></div>
       <div class="sum-sub"><span>${T.deposit(Math.round(C.senal * 100))}</span><strong>${euro(Math.round(q.total * C.senal * 100) / 100)}</strong></div>
       <div class="sum-sub"><span>${T.refundable}</span><span>${euro(C.fianza)}</span></div>
       <div class="sum-sub"><span>${T.km}</span><span>${q.days >= C.kmIlimitadoDesde ? T.kmUnlimited : C.kmAlquilerCorto.toLocaleString(LOC) + ' km'}</span></div>
+      ${q.ok && q.faltan ? `<p class="sum-faltan">${T.promo.more(q.faltan, Math.round(PROMO.descuento * 100))}</p>` : ''}
       ${q.ok ? '' : `<p class="alert">${T.minAlert(T.season[q.minId], q.min, q.min - q.days)}</p>`}`;
     form.hidden = !q.ok;
+    if (soloPrecio === true) return;
     medir({ que: 'precio', dias: q.days, mes: start.getMonth() + 1, temporada: q.lines.map(l => l.s).join('+'), ok: q.ok });
     summaryBody.classList.remove('sum-reveal');
     void summaryBody.offsetWidth;
@@ -503,7 +521,7 @@
       T.msg.intro,
       `• ${T.msg.from}: ${fmt(start, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}`,
       `• ${T.msg.to}: ${fmt(end, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}`,
-      `• ${T.msg.days}: ${current.days} · ${T.msg.price}: ${euro(current.total)}`,
+      `• ${T.msg.days}: ${current.days} · ${T.msg.price}: ${euro(current.total)}${current.dto ? ` (${T.promo.msg(Math.round(PROMO.descuento * 100))})` : ''}`,
       `• ${T.msg.people}: ${f.get('personas')}`,
       `• ${T.msg.name}: ${f.get('nombre')}`,
       `• ${T.msg.phone}: ${f.get('telefono')}`,
