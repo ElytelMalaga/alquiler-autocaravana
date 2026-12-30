@@ -1005,10 +1005,14 @@ button.cromo-photo:focus-visible { outline: 3px solid var(--orange); outline-off
 .p27-barra small { flex-basis: 100%; font-size: .84rem; line-height: 1.35; } .p27-cta small { display: block; margin-top: 7px; font-size: .88rem; }
 .p27-bono { margin: 0 0 14px; } .p27-bono .p27-chapa { margin: 0 0 6px; } .p27-bono small { display: block; font-size: .85rem; line-height: 1.4; color: var(--ink-3); } .p27-td small { display: block; margin-top: 2px; font-size: .82rem; color: var(--ink-3); }
 .sum-cliente { margin: 14px 0 10px; padding: 11px 12px; background: #fff3cf; border-radius: 8px; font-size: .97rem; line-height: 1.4; cursor: pointer; } .sum-cliente small { display: block; font-size: .85rem; margin-top: 2px; }
+.p27 h2 .p27-n { white-space: nowrap; color: #ffd36b; } .p27 h2 .p27-n small { display: inline; font-size: .6em; max-width: none; margin: 0 0 0 .1em; letter-spacing: 0; color: inherit; }
 .p27-td span { display: block; white-space: nowrap; } .p27-td b { font: 800 1.35rem/1.25 var(--f-display); color: var(--orange); }
 .p27-cta { font-size: 1.1rem; } .cta-band .p27-cta { color: var(--ink); max-width: none; } .p27-cta strong { background: var(--sun); padding: 2px 8px 3px; border-radius: 5px; margin-right: 4px; }
 .sum-dto { display: flex; justify-content: space-between; gap: 10px; margin: 6px 0; padding: 9px 12px; background: var(--sun); color: var(--ink); border-radius: 8px; font-weight: 700; font-variant-numeric: tabular-nums; }
 .sum-faltan { margin: 14px 0 0; padding: 10px 12px; background: #fff3cf; border-radius: 8px; font-size: .95rem; line-height: 1.45; }
+@media (min-width: 1101px) {
+  .p27-nav .p27-tx { display: grid; grid-template-columns: auto 1fr; column-gap: 20px; align-items: center; } .p27-nav .p27-tx > * { grid-column: 1 / -1; } .p27-nav .p27-tx > .btn { grid-column: 1; } .p27-nav .p27-tx > small { grid-column: 2; margin: 0; }
+}
 @media (max-width: 1100px) {
   .p27.p27-nav { background: linear-gradient(#071a38, #0a2549); } .p27-nav .p27-tx { width: auto; } .p27-nav .p27-esc { margin-top: -38vw; } .p27-nav .p27-van { width: 22%; animation-name: p27-pasa-m; }
   .p27-tx small { max-width: 66ch; }
